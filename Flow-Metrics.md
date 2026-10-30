@@ -3,3 +3,11 @@
 | Date | WIP |
 |---|---|
 | 2026-10-30 | 3 |
+
+## Definition of "In Progress"
+
+An item that has its iteration marked as the current iteration and is marked as "In Progress" status is in progress
+
+## Definition of Done
+
+An item that has its status marked as done
