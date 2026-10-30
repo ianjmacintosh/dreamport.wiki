@@ -11,3 +11,7 @@ An item that has its iteration marked as the current iteration and is marked as 
 ## Definition of Done
 
 An item that has its status marked as done
+
+### Research Questions
+
+* Do we count parent items?
