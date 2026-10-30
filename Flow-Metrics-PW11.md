@@ -1,4 +1,4 @@
-# Flow Metrics, PW11 (Oct 24–31, 2026)
+# Flow Metrics, PW11 (2026-10-24 to 2026-10-31)
 
 Daily counts for the PW11 sprint. Kept by hand, once a day. Definitions are working definitions and may change before the retro.
 
@@ -13,15 +13,15 @@ Daily counts for the PW11 sprint. Kept by hand, once a day. Definitions are work
 
 | Date | In progress (WIP) | Ready | Done | Blocked and why |
 |---|---|---|---|---|
-| Fri Oct 30 | 3 (#214, #215, #216) | 1 (#217) | 0 | #216 waits for #215's backend to merge |
+| 2026-10-30 | 3 (#214, #215, #216) | 1 (#217) | 0 | #216 waits for #215's backend to merge |
 
 ## Item log
 
 | Item | Moved to In progress | Moved to Done | Notes |
 |---|---|---|---|
-| #214 Access setting | Fri Oct 30 | | Build started; Radio component committed |
-| #215 Request and version rules | Fri Oct 30 | | Backend first; UI signed off |
-| #216 Guide's Request list | Fri Oct 30 | | UI signed off; waits for #215 backend |
+| #214 Access setting | 2026-10-30 | | Build started; Radio component committed |
+| #215 Request and version rules | 2026-10-30 | | Backend first; UI signed off |
+| #216 Guide's Request list | 2026-10-30 | | UI signed off; waits for #215 backend |
 | #217 Terms | | | Ready; not started |
 
 ## At the retro
