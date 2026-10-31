@@ -12,6 +12,8 @@ Checkable by: a signed-out visitor fills in the form and submits it. The applica
 
 The sprint isn't a polish sprint. The polish needed for "showtime" gets defined during PW12, as its own list, and gets scheduled once it's ordered.
 
+**Time must be set aside in PW12 for defining what's left to polish.** Schedule it on the calendar before the sprint starts, not as leftover time. Without it, the polish list doesn't get written, and it stays a feeling.
+
 ## Open questions for planning
 
 - **Granting Guide.** Today a User becomes a Guide only when their address is on the `GUIDE_EMAILS` list (#190). Approving an application that way means editing an environment variable and redeploying. Options:
