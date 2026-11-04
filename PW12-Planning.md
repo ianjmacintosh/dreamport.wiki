@@ -13,7 +13,7 @@ A Guide sets a price on a Path, and a User buys it in Stripe test mode and gets 
 ## Decisions made at planning
 
 - **Refund window:** 14 days, from the purchase. Refunds inside the window are plain platform refunds. The Guide's transfer is created only after the window closes.
-- **Charges:** separate charges and transfers, with Dreamport as merchant of record. See [[docs/research-stripe-connect.md]] in the repo and ADR 0015.
+- **Charges:** separate charges and transfers, with Dreamport as merchant of record. See `docs/research-stripe-connect.md` in the repo and ADR 0015.
 - **Processing fee:** not decided. Open for Ian before live charges.
 
 ## Live-readiness checklist
