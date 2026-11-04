@@ -28,13 +28,15 @@ Users can pay Guides for Paths on the Dreamport platform. The User gets the Path
 - **Fixed and percentage fees:** Stripe's per-transaction fee and its percentage come out of Dreamport's 15%. The Guide's share isn't reduced by them.
 - **Price and Buy button:** core to the goal, not polish. They stay in scope.
 - **Payout fee:** $3 per payout, deducted from the Guide's payout. Connect's monthly and per-payout fees are covered by it and by Dreamport's cut. Guides with no payout in a month pay nothing.
-- **Money flow:** Dreamport holds each sale's money. After the 14-day window, and when the Guide asks, Dreamport transfers the balance less the $3 payout fee. The fee stays with Dreamport automatically.
+- **Money flow:** Dreamport's database holds each Guide's balance. Stripe moves money only on withdrawal: after the 14-day window, when the Guide asks, Dreamport transfers the balance less the $3 payout fee to the Guide's Connect account, which pays out to their bank. The fee stays with Dreamport.
 - **Direct charges:** considered and not taken. The Guide would be merchant of record, which changes ADR 0015 and the anonymity rule.
 
 ## Open
 
 - Minimum payout: none. A $3.01 withdrawal nets Dreamport about $0.74 after Stripe's costs, and the fee makes small withdrawals not worth making.
 - Spike: confirm the money flow works with Stripe, including whether manual payouts work with v2 accounts.
+- Ledger: Dreamport's balance records must reconcile with Stripe's balance. A withdrawal must be idempotent, so a retry can't pay out twice.
+- Refunds: inside the window, a refund reverses the ledger entry and the Stripe charge. After the window, the balance has been released, so a refund policy is needed. Guide terms must say what happens.
 - Open for live: whether holding Guides' balances needs a money-transmission licence. Unverified; check before the first live payout.
 - ADR 0015 and CONTEXT.md ("Guide pays nothing otherwise") change to allow the payout fee. Ian is fine with the ADR change; the amendment is a sprint item.
 - Guide terms: the payout fee has to be stated plainly.
