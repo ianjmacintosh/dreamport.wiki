@@ -27,10 +27,14 @@ Users can pay Guides for Paths on the Dreamport platform. The User gets the Path
 - **Cut:** 15% of each sale, whether the User found the Path through Dreamport or elsewhere. There's no separate rate by channel.
 - **Fixed and percentage fees:** Stripe's per-transaction fee and its percentage come out of Dreamport's 15%. The Guide's share isn't reduced by them.
 - **Price and Buy button:** core to the goal, not polish. They stay in scope.
+- **Payout fee:** $3 per payout, deducted from the Guide's payout. Connect's monthly and per-payout fees are covered by it and by Dreamport's cut. Guides with no payout in a month pay nothing.
+- **Direct charges:** considered and not taken. The Guide would be merchant of record, which changes ADR 0015 and the anonymity rule.
 
 ## Open
 
-- Whether Stripe's monthly Connect fee ($2 per active Guide, per month they receive a payout) and per-payout fee come out of Dreamport's 15% too. At $8.00 a sale, a Guide with one sale in a month costs more in Connect fees than Dreamport keeps from that sale, so the payout schedule matters. Needs a decision before the sprint.
+- Minimum payout amount, if any. A $3 fee on a one-sale payout takes almost half of it.
+- ADR 0015 and CONTEXT.md ("Guide pays nothing otherwise") change to allow the payout fee. Ian is fine with the ADR change; the amendment is a sprint item.
+- Guide terms: the payout fee has to be stated plainly.
 - Cut order if the sprint runs short. Not yet agreed. Price and Buy button are no longer candidates for cutting.
 
 ## Live-readiness checklist (proposed, not yet reviewed)
