@@ -19,11 +19,17 @@ Users can pay Guides for Paths on the Dreamport platform. The User gets the Path
 - **Entity:** Ian as a US citizen, with a US bank account.
 - **Stripe pre-approval** for restricted businesses: Ian is asking now. The goal doesn't wait on it.
 
+## Decisions made at planning (continued)
+
+- **Guide onboarding:** Stripe's hosted onboarding, the default. It's in scope this sprint.
+- **Processing fees:** Dreamport absorbs them. The Guide's share isn't reduced by Stripe's fee.
+- **Prices:** fixed for this sprint.
+
 ## Open
 
-- Cut order if the sprint runs short. Not yet agreed.
-- Processing fee: whether Dreamport absorbs it or passes it on. Needed before live charges.
-- Whether Guide onboarding beyond Stripe's hosted default is in scope. Not yet agreed.
+- The cut percentage Dreamport takes per sale. The research used 10% as a placeholder. Needed before the price display is signed off.
+- What "prices will be fixed for this sprint" means for the Guide's price setting. Working assumption: a Guide can't set their own price this sprint. Needs confirming.
+- Cut order if the sprint runs short. Not yet agreed; onboarding is no longer the first cut.
 
 ## Live-readiness checklist (proposed, not yet reviewed)
 
