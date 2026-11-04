@@ -1,29 +1,46 @@
-# PW12 Planning (parked ideas)
+# PW12 Planning (Oct 31 to Nov 7, 2026)
 
-Pinned ahead of PW12 planning, so the ideas aren't lost. Nothing here is decided.
+Planning ran Wed Nov 4 at 1pm, moved from Tuesday because the office was closed for a holiday.
 
-## Proposed sprint goal
+## Sprint goal
 
-A visitor can apply to become a Guide through a form on the site, and Ian can see the application.
+Users can pay Guides for Paths on the Dreamport platform. The User gets the Path, the Guide gets the money. As long as keys can be updated to "go live," test mode is OK while approvals are pending.
 
-Checkable by: a signed-out visitor fills in the form and submits it. The application shows up where Ian can read it. The form needs sign-off before it's built (AGENTS.md).
+**Checkable at review:**
+- Two test accounts: a Guide sets a price, and the other User buys the Path and it's Added.
+- The Guide's payout shows after the 14-day refund window. How that's shown in test mode is an implementation check.
+- A refund inside the window is recorded.
+- The path to live is written down: keys are updated, no code change needed.
 
-## Not the goal: polish
+## Decisions made at planning
 
-The sprint isn't a polish sprint. The polish needed for "showtime" gets defined during PW12, as its own list, and gets scheduled once it's ordered.
+- **Refund window:** 14 days from the purchase. Refunds inside it are plain platform refunds. The Guide's transfer is created only after it closes.
+- **Charges:** separate charges and transfers, with Dreamport as merchant of record (ADR 0015, `docs/research-stripe-connect.md`).
+- **Entity:** Ian as a US citizen, with a US bank account.
+- **Stripe pre-approval** for restricted businesses: Ian is asking now. The goal doesn't wait on it.
 
-**Time must be set aside in PW12 for defining what's left to polish.** Schedule it on the calendar before the sprint starts, not as leftover time. Without it, the polish list doesn't get written, and it stays a feeling.
+## Open
 
-## Open questions for planning
+- Cut order if the sprint runs short. Not yet agreed.
+- Processing fee: whether Dreamport absorbs it or passes it on. Needed before live charges.
+- Whether Guide onboarding beyond Stripe's hosted default is in scope. Not yet agreed.
 
-- **Granting Guide.** Today a User becomes a Guide only when their address is on the `GUIDE_EMAILS` list (#190). Approving an application that way means editing an environment variable and redeploying. Options:
-  - Put granting in the app, so approval doesn't need a deploy.
-  - Keep granting manual, and stop the goal at "applications are collected and visible."
-- **Notification.** Ian should know an application arrived. Email is still open (#134, #194). The first version may be a page Ian checks.
-- **Public launch.** Opening sign-up to strangers is a public launch, which #143 (legal review) gates. Raise #143 at planning.
+## Live-readiness checklist (proposed, not yet reviewed)
+
+- [ ] Stripe pre-approval for restricted businesses.
+- [ ] Purchase and Guide terms, written in plain English (refunds, the 14-day window, disputes).
+- [ ] 1099 filing: Dreamport files under platform pricing. Check IRS thresholds before the first payout.
+- [ ] ADR 0015 amended: disputes are Dreamport's exposure; recovery from Guides is best effort.
+- [ ] Live-mode webhook endpoints, including the Connect endpoint for account events.
+- [ ] Live keys set as Worker secrets through the Cloudflare dashboard.
+
+## Out of scope
+
+- Live charges until the checklist is done.
+- Stripe Tax, EU sales, and non-US Guides.
 
 ## Related
 
-- Showtime: the polish list and the buyer's path, to be defined during PW12.
-- Payments: manual unlock needs no payment flow in the product. Stripe waits until Dreamport decides whether it handles money.
-- The PW11 review (Sat Oct 31) is the input for the polish list.
+- Guide sign-up form (parked for PW13).
+- Guide granting in-app (parked for PW13).
+- #143 legal review: still gates opening sign-up to strangers.
