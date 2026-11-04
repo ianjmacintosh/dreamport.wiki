@@ -23,13 +23,15 @@ Users can pay Guides for Paths on the Dreamport platform. The User gets the Path
 
 - **Guide onboarding:** Stripe's hosted onboarding, the default. It's in scope this sprint.
 - **Processing fees:** Dreamport absorbs them. The Guide's share isn't reduced by Stripe's fee.
-- **Prices:** fixed for this sprint.
+- **Prices:** fixed for this sprint. Guides can't set their own price. The price is $8.00 USD.
+- **Cut:** 15% of each sale, whether the User found the Path through Dreamport or elsewhere. There's no separate rate by channel.
+- **Fixed and percentage fees:** Stripe's per-transaction fee and its percentage come out of Dreamport's 15%. The Guide's share isn't reduced by them.
+- **Price and Buy button:** core to the goal, not polish. They stay in scope.
 
 ## Open
 
-- The cut percentage Dreamport takes per sale. The research used 10% as a placeholder. Needed before the price display is signed off.
-- What "prices will be fixed for this sprint" means for the Guide's price setting. Working assumption: a Guide can't set their own price this sprint. Needs confirming.
-- Cut order if the sprint runs short. Not yet agreed; onboarding is no longer the first cut.
+- Whether Stripe's monthly Connect fee ($2 per active Guide, per month they receive a payout) and per-payout fee come out of Dreamport's 15% too. At $8.00 a sale, a Guide with one sale in a month costs more in Connect fees than Dreamport keeps from that sale, so the payout schedule matters. Needs a decision before the sprint.
+- Cut order if the sprint runs short. Not yet agreed. Price and Buy button are no longer candidates for cutting.
 
 ## Live-readiness checklist (proposed, not yet reviewed)
 
