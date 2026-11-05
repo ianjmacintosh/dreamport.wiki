@@ -1,6 +1,10 @@
 # Process Specifics
 
-How the team runs its sprint events and records flow. The PW12 planning and retro pages are the examples. This page is the rules.
+This page explains how this project's process works. "Process" includes things like:
+
+* What events happen and what their purpose is
+* What things happen during those events
+* How exactly we measure how long work takes
 
 ## Events
 
