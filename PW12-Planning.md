@@ -28,7 +28,7 @@ Users can pay Guides for Paths on the Dreamport platform. The User gets the Path
 - **Fixed and percentage fees:** Stripe's per-transaction fee and its percentage come out of Dreamport's 15%. The Guide's share isn't reduced by them.
 - **Price and Buy button:** core to the goal, not polish. They stay in scope.
 - **Payout fee:** $3 per payout, deducted from the Guide's payout. Connect's monthly and per-payout fees are covered by it and by Dreamport's cut. Guides with no payout in a month pay nothing.
-- **Money flow:** Dreamport's database holds each Guide's balance. Stripe moves money only on withdrawal: after the 14-day window, when the Guide asks, Dreamport transfers the balance less the $3 payout fee to the Guide's Connect account, which pays out to their bank. The fee stays with Dreamport.
+- **Money flow:** *Superseded Nov 5: each Guide's share now sits in their own Stripe account from the moment of sale. See [Money Flow](Money-Flow) for the diagram.* Dreamport's database holds each Guide's balance. Stripe moves money only on withdrawal: after the 14-day window, when the Guide asks, Dreamport transfers the balance less the $3 payout fee to the Guide's Connect account, which pays out to their bank. The fee stays with Dreamport.
 - **Direct charges:** considered and not taken. The Guide would be merchant of record, which changes ADR 0015 and the anonymity rule.
 
 ## Decisions made after planning (Nov 4)
