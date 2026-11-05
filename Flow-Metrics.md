@@ -15,7 +15,7 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #217 | 2026-10-29 20:01 UTC | 2026-10-30 19:14 UTC | See note 1 |
 | #225 | 2026-10-31 16:24 UTC | 2026-10-31 17:38 UTC | See note 1 |
 | #229 | 2026-11-04 16:29 UTC | | Parent item. See note 3. See note 2 |
-| #230 | 2026-11-05 01:22 UTC | | See note 2 |
+| #230 | 2026-11-05 01:22 UTC | 2026-11-05 21:44 UTC | See note 2 |
 | #231 | 2026-11-05 01:22 UTC | | See note 2 |
 | #232 | 2026-11-05 01:22 UTC | | See note 2 |
 | #233 | 2026-11-05 01:22 UTC | | See note 2 |
