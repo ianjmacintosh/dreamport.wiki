@@ -21,6 +21,8 @@ All events are stored as calendar events with reminders
 
 **Tracking:** the team records each item's issue number, start time, and finish time in [Flow-Metrics](Flow-Metrics).
 
+**Daily table update:** at the start of each daily scrum, before the item-by-item walk, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
+
 **Decisions:** the daily scrum doesn't settle decisions that need the product owner's confirmation. Those go to the planning page or the issue, after Ian confirms them.
 
 # Flow metrics
