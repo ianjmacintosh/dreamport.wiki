@@ -10,7 +10,7 @@ This page explains how this project's process works. "Process" includes things l
 
 All events are stored as calendar events with reminders
 
-## Daily scrum
+### Daily scrum
 
 **When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BRT (Rio).
 
@@ -53,7 +53,7 @@ The can happen through the CLI or through the GitHub Web-based UI, but the most 
 
 - **Why a comment:** it's on the issue, it's readable by the API, and the flow table reads from it.
 
-## Related
+# Related
 
 - [PW12-Planning](PW12-Planning)
 - [Flow-Metrics](Flow-Metrics)
