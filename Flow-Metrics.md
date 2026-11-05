@@ -24,7 +24,7 @@ Start is defined in [Process Specifics](Process-Specifics#start-of-work). Finish
 
 **Note 1 (PW11):** The iteration-set time isn't recorded, so the start is the first In progress event. The PW11 retro says these items were tagged on Oct 30, so their true start is probably Oct 30, not Oct 29.
 
-**Note 2 (PW12):** The iteration-set time isn't recorded. The start is the nearest recorded event, the Ready move (for #229, the time it was added to the project). Each child issue has an "Iteration marked" comment recording this time, marked as reconstructed.
+**Note 2 (PW12):** The iteration-set time isn't recorded. The start is the nearest recorded event, the Ready move (for #229, the time it was added to the project). Each child issue has an "Iteration set" comment recording this time, marked as reconstructed.
 
 **Note 3 (parent items):** #213 and #229 are goals, not PBIs. They're included so the goal's timing is visible. Their times aren't the sum of their children's.
 

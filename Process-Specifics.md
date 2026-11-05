@@ -4,7 +4,7 @@ How the team runs its sprint events and records flow. The PW12 planning and retr
 
 ## Daily scrum
 
-**When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BST. Each one has a reminder on the calendar.
+**When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BRT (Rio). Each one has a reminder on the calendar.
 
 **Ownership:** the developers own the daily scrum. If the developers want someone to run it on their behalf, they can ask, but the developers always own the meeting.
 
@@ -38,7 +38,7 @@ An item has started when its **Iteration** field is set to the current iteration
 
 When an item's Iteration field is set, the team records it on the issue in the same step:
 
-`Iteration marked PW12 on 2026-11-05 at 01:26 UTC`
+`Iteration set: PW12 at 2026-11-05 01:22 UTC`
 
 - **Through the CLI:** the command that sets the field also posts this comment.
 - **In the GitHub UI:** the set time isn't captured automatically. Compare each item's Iteration field with its issue comments, and add the comment with the time it was set. If that time is only the closest known event, say "reconstructed" in the comment.
