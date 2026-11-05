@@ -27,16 +27,11 @@ All events are stored as calendar events with reminders
 
 Table and dates: [Flow-Metrics](Flow-Metrics).
 
-## Start of work
+- **Start time:** An item starts the moment its "Iteration" field matches an iteration that has started
 
-An item has started the very first millisecond after its "Iteration" field is matches an iteration with a "Start date" that has already elapsed
+* If the iteration field is set to a future iteration, the start time remains unset until that iteration starts. When the iteration begins, we consider it has started at that same minute (00:00 UTC if we say the iteration begins at 00:00 UTC, which is the GitHub Projects default)
+* If the iteration field is set to a started or past iteration, the start time is when the iteration field gets set
 
-* If the iteration field is set to a future iteration, it starts the moment that iteration's start date elapses.
-* If the iteration field is set to an iteration that has already started, it starts the moment the iteration field is set.
-
-An item has started when its **Iteration** field is set to the current iteration and "today" falls within that iteration's date range.
-
-- **Start time:** the timestamp when the Iteration field was set. A Ready item with an iteration set has started, so Ready is not a separate stage.
 - **Finish time:** the timestamp when the item's status became Done.
 - **Format:** timestamps in UTC, to the minute, written as `2026-11-05 01:22 UTC`. Work with AI moves in minutes and hours, so dates alone hide too much.
 - **Gap:** GitHub doesn't record when a project custom field such as Iteration is set. The issue timeline and the item's `updatedAt` don't help. Until it's recorded going forward, use the nearest recorded event and say so in the table.
