@@ -4,11 +4,11 @@ This page explains how this project's process works. "Process" includes things l
 * What things happen during those events
 * How exactly we measure how long work takes
 
-## Events
+# Events
 
 All events are stored as calendar events with reminders
 
-### Daily scrum
+## Daily scrum
 
 **When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BRT (Rio).
 
@@ -23,11 +23,11 @@ All events are stored as calendar events with reminders
 
 **Decisions:** the daily scrum doesn't settle decisions that need the product owner's confirmation. Those go to the planning page or the issue, after Ian confirms them.
 
-## Flow metrics
+# Flow metrics
 
 Table and dates: [Flow-Metrics](Flow-Metrics).
 
-### Start of work
+## Start of work
 
 An item has started the very first millisecond after its "Iteration" field is matches an iteration with a "Start date" that has already elapsed
 
@@ -41,7 +41,7 @@ An item has started when its **Iteration** field is set to the current iteration
 - **Format:** timestamps in UTC, to the minute, written as `2026-11-05 01:22 UTC`. Work with AI moves in minutes and hours, so dates alone hide too much.
 - **Gap:** GitHub doesn't record when a project custom field such as Iteration is set. The issue timeline and the item's `updatedAt` don't help. Until it's recorded going forward, use the nearest recorded event and say so in the table.
 
-### Recording the Iteration field
+## Recording the Iteration field
 
 When an item's Iteration field is set, the team records it on the issue in the same step:
 
