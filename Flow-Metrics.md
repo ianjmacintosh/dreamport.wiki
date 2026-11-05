@@ -1,13 +1,28 @@
 # Flow Metrics
 
-| Date | WIP |
-|---|---|
-| 2026-10-30 | 3 |
-| 2026-10-31 | 0 |
+Times are UTC, to the minute. Source: GitHub issues and the project board. See [Process Specifics](Process-Specifics) for the rules.
 
-## Definition of "In Progress"
+## Start and finish
 
-An item that has its iteration marked as the current iteration and is marked as "In Progress" status is in progress
+| PBI Number | Start Date | Finish Date | Add'l notes |
+|---|---|---|---|
+| #214 | 2026-10-29 20:01 UTC | 2026-10-30 16:36 UTC | See note 1 |
+| #215 | 2026-10-29 20:01 UTC | 2026-10-30 17:09 UTC | See note 1 |
+| #216 | 2026-10-29 20:01 UTC | 2026-10-30 18:04 UTC | See note 1 |
+| #217 | 2026-10-29 20:01 UTC | 2026-10-30 19:14 UTC | See note 1 |
+| #225 | 2026-10-31 16:24 UTC | 2026-10-31 17:38 UTC | See note 1 |
+| #230 | 2026-11-05 01:22 UTC | | See note 2 |
+| #231 | 2026-11-05 01:22 UTC | | See note 2 |
+| #232 | 2026-11-05 01:22 UTC | | See note 2 |
+| #233 | 2026-11-05 01:22 UTC | | See note 2 |
+
+Excluded: #213 and #229 are parent issues (goals), not PBIs.
+
+Start is defined in [Process Specifics](Process-Specifics#start-of-work). Finish is the time the item's status became Done.
+
+**Note 1 (PW11):** The iteration-set time isn't recorded, so the start is the first In progress event. The PW11 retro says these items were tagged on Oct 30, so their true start is probably Oct 30, not Oct 29.
+
+**Note 2 (PW12):** The iteration-set time isn't recorded. The start is the Ready event, the nearest recorded event to when the iteration was set. Each issue has an "Iteration set" comment recording this time, marked as reconstructed.
 
 ## Definition of Done
 
@@ -15,6 +30,12 @@ An item that has its status marked as done
 
 ### Research Questions
 
-* Do we count parent items?
-* What terms do we use for started and finished? "Definition of Done" is loaded
+* What terms do we use for started and finished? Resolved in [Process Specifics](Process-Specifics).
+* Do we count parent items? Proposed no: #213 and #229 are left out of the table above. Not yet confirmed.
 * Do we just count WIP or do we count items closed and items opened in a given day?
+
+## ~~Definition of "In Progress"~~
+
+~~An item that has its iteration marked as the current iteration and is marked as "In Progress" status is in progress~~
+
+Superseded: see [Process Specifics](Process-Specifics#start-of-work).
