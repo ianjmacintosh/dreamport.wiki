@@ -1,5 +1,3 @@
-# Process Specifics
-
 This page explains how this project's process works. "Process" includes things like:
 
 * What events happen and what their purpose is
