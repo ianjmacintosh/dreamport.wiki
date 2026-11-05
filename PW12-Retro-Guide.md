@@ -6,9 +6,9 @@ Status: draft, not yet confirmed by Ian.
 
 ## Before the retro
 
-- [ ] **Iteration comments:** each PW12 item has an "Iteration set" comment with a UTC time (see [Process Specifics](Process-Specifics#recording-the-iteration-field)). Items set in the UI without a comment get one now, marked as reconstructed.
+- [ ] **Iteration comments:** each PW12 item has an "Iteration marked" comment, with the iteration's name and a UTC time (see [Process Specifics](Process-Specifics#recording-the-iteration-field)). Items set in the UI without a comment get one now, marked as reconstructed.
 - [ ] **Flow table:** every PBI in PW12 has a start and finish in [Flow-Metrics](Flow-Metrics). Notes say where a time is reconstructed.
-- [ ] **Daily scrums:** each day from Wed Nov 4 to Sat Nov 7 is recorded, with the WIP count.
+- [ ] **Daily scrums:** each day from Wed Nov 4 to Sat Nov 7 is recorded.
 
 ## Sprint goal
 
@@ -19,8 +19,8 @@ Read the goal from [PW12 Planning](PW12-Planning). Then check it against the rev
 1. **Goal result:** met, partly met, or not met, and what's evidence for it.
 2. **What shipped:** issues and PRs, with what each one delivers.
 3. **What went well and what didn't.**
-4. **Checks from the PW11 retro:** the daily scrum, its reminder, and the WIP count, as in the PW12 Retro page.
-5. **Iteration-set comments:** did each item get one when its iteration was set? Count the gaps, and say which were reconstructed.
+4. **Checks from the PW11 retro:** the daily scrum and its reminder, as in the PW12 Retro page.
+5. **Iteration comments:** did each item get an "Iteration marked" comment, with the iteration's name and a UTC time, when its iteration was set? Count the gaps, and say which were reconstructed. Discuss whether the comment is the right way to track this, or whether the team needs something better.
 6. **Start and finish times:** do the table's times match the GitHub data? Anything new to record for the process?
 7. **One change for PW13.**
 
