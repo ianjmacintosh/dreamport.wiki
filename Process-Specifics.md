@@ -29,8 +29,8 @@ Table and dates: [Flow-Metrics](Flow-Metrics).
 
 - **Start time:** An item starts the moment its "Iteration" field matches an iteration that has started
 
-* If the iteration field is set to a future iteration, the start time remains unset until that iteration starts. When the iteration begins, we consider it has started at that same minute (00:00 UTC if we say the iteration begins at 00:00 UTC, which is the GitHub Projects default)
-* If the iteration field is set to a started or past iteration, the start time is when the iteration field gets set
+  - If the iteration field is set to a future iteration, the start time remains unset until that iteration starts. If the iteration starts at 00:00 UTC, the item starts at 00:00 UTC
+  - If the iteration field is set to a started or past iteration, the start time is when the iteration field gets set
 
 - **Finish time:** the timestamp when the item's status became Done.
 - **Format:** timestamps in UTC, to the minute, written as `2026-11-05 01:22 UTC`. Work with AI moves in minutes and hours, so dates alone hide too much.
@@ -38,11 +38,13 @@ Table and dates: [Flow-Metrics](Flow-Metrics).
 
 ## Recording the Iteration field
 
-When an item's Iteration field is set, the team records it on the issue in the same step:
+When an item's Iteration field is set, the team must record it on the issue:
 
 `Iteration set: PW12 at 2026-11-05 01:22 UTC`
 
-The can happen through the CLI or through the GitHub Web-based UI, but the most important thing is that it happens so it can be read later for tracking.
+That can happen through the CLI or through the GitHub Web-based UI, but the most important thing is that it happens so it can be read later for tracking.
+
+> *Warning*: If this comment is *NOT* added, there will be a gap in the flow metrics data! This will require researching the issue and estimating based on the available data
 
 - **Why a comment:** it's on the issue, it's readable by the API, and the flow table reads from it.
 
