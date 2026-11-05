@@ -2,8 +2,6 @@
 
 For the PW12 retro on Sat Nov 7. Fill in [PW12 Retro](Retro-2026-11-07) as you go. This page lists what to check first.
 
-Status: draft, not yet confirmed by Ian.
-
 ## Before the retro
 
 - [ ] **Iteration comments:** each PW12 item has an "Iteration marked" comment, with the iteration's name and a UTC time (see [Process Specifics](Process-Specifics#recording-the-iteration-field)). Items set in the UI without a comment get one now, marked as reconstructed.

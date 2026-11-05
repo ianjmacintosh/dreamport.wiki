@@ -2,8 +2,6 @@
 
 How the team runs its sprint events and records flow. The PW12 planning and retro pages are the examples. This page is the rules.
 
-Status: **draft, not yet confirmed by Ian.** Items marked *(to confirm)* are proposals.
-
 ## Daily scrum
 
 **When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BST. Each one has a reminder on the calendar.
