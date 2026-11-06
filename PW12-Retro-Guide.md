@@ -4,7 +4,7 @@ For the PW12 retro on Sat Nov 7. Fill in [PW12 Retro](Retro-2026-11-07) as you g
 
 ## Before the retro
 
-- [ ] **Iteration comments:** each PW12 item has an "Iteration set" comment, with the iteration's name and a UTC time (see [Process Specifics](Process-Specifics#recording-the-iteration-field)). Items set in the UI without a comment get one now, marked as reconstructed.
+- [ ] **Iteration comments:** each PW12 item has an "Iteration set" comment, with the iteration's name and a UTC time (see [Process Specifics](Process-Specifics#recording-the-iteration-field)). Items set in the UI without a comment get one now. The comment may say the time is reconstructed or estimated.
 - [ ] **Flow table:** every PBI in PW12 has a start and finish in [Flow-Metrics](Flow-Metrics). Notes say where a time is reconstructed.
 - [ ] **Daily scrums:** each day from Wed Nov 4 to Sat Nov 7 is recorded.
 
