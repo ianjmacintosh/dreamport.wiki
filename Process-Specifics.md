@@ -36,7 +36,7 @@ Table and dates: [Flow-Metrics](Flow-Metrics).
 
 - **Finish time:** the timestamp when the item's status became Done.
 - **Format:** timestamps in UTC, to the minute, written as `2026-11-05 01:22 UTC`. Work with AI moves in minutes and hours, so dates alone hide too much.
-- **Gap:** GitHub doesn't record when a project custom field such as Iteration is set. The issue timeline and the item's `updatedAt` don't help. Until it's recorded going forward, use the nearest recorded event and say so in the table.
+- **Gap:** GitHub doesn't record when a project custom field such as Iteration is set. The issue timeline and the item's `updatedAt` don't help. Until it's recorded going forward, use the nearest recorded event. Anyone may say in the table that a time is reconstructed or estimated, based on the evidence.
 
 ## Recording the Iteration field
 
