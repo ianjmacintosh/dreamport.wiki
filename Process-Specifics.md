@@ -6,11 +6,22 @@ This page explains how this project's process works. "Process" includes things l
 
 # Events
 
-All events are stored as calendar events with reminders
+All events are stored as calendar events with reminders, on Google Calendar. All times are BRT (Rio).
+
+| Event | When | Length |
+|---|---|---|
+| Planning | Tuesday, at the start of the sprint | 30 minutes |
+| Daily scrum | 1pm, Wednesday to Saturday. On Tuesdays, 1:30pm, right after planning | 15 minutes |
+| Sprint review | Saturday, closing day of the sprint | 30 minutes |
+| Sprint retro | Saturday, after the review | 60 minutes |
+
+Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 ## Daily scrum
 
-**When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning. All times are BRT (Rio).
+**When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning.
+
+**Length:** 15 minutes. It ends at 15 minutes, even if the plan isn't finished.
 
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
 
