@@ -1,6 +1,10 @@
 # Daily Scrum Notes
 
-One entry per daily scrum, newest first. The scrum master writes each entry after the scrum, as [Process Specifics](Process-Specifics#daily-scrum) describes. Times are BRT, and the Flow-Metrics note gives the UTC time of each change.
+The index for the daily scrum record. Each sprint has its own ledger, and the sprint's other events have their own pages.
+
+## How each entry is written
+
+Each entry goes in its sprint's ledger, newest first, after the scrum, as [Process Specifics](Process-Specifics#daily-scrum) describes. Times are BRT, and the Flow-Metrics note gives the UTC time of each change.
 
 Template:
 
@@ -12,10 +16,9 @@ Template:
 - **Decisions:** anything confirmed by Ian. Mark anything not yet confirmed as open.
 ```
 
-## 2026-11-06 (Fri), PW12, 12:58 BRT
+## Sprints
 
-- **Flow table:** no change on the walk-through. #230's finish was already recorded. #233's finish (22:46 UTC) was added later, the same day.
-- **Sprint goal:** on track, with little slack (Ian's call). No PW12 item was In progress at the start.
-- **Work in progress:** none in progress at the start. #229, #231 and #233 were set In progress that day, and agents were started on #231 and #233.
-- **Decisions:** #231's prototype round first, with the docs work (#233) in parallel. #229 to In progress. The ledger term was left open until later.
-- **Note:** this is the only PW12 daily scrum with a record. Attendance was not kept for the others.
+| Sprint | Daily scrum notes | Planning | Review | Retro |
+|---|---|---|---|---|
+| PW12 (Oct 31 to Nov 7) | [PW12-Daily-Scrum-Notes](PW12-Daily-Scrum-Notes) | [PW12-Planning](PW12-Planning) | [Sprint-Review-PW12](Sprint-Review-PW12) | [Retro-2026-11-07](Retro-2026-11-07) |
+| PW15 (Nov 24 to Nov 28) | [PW15-Daily-Scrum-Notes](PW15-Daily-Scrum-Notes) | [PW15-Planning](PW15-Planning) | [PW15-Review](PW15-Review) | [PW15-Retro](PW15-Retro) |
