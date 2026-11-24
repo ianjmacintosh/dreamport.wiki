@@ -10,10 +10,10 @@ All events are stored as calendar events with reminders, on Google Calendar. All
 
 | Event | When | Length |
 |---|---|---|
-| Planning | Tuesday, at the start of the sprint | 30 minutes |
-| Daily scrum | 1pm, Wednesday to Saturday. On Tuesdays, 1:30pm, right after planning | 15 minutes |
-| Sprint review | Saturday, closing day of the sprint | 30 minutes |
-| Sprint retro | Saturday, after the review | 60 minutes |
+| Planning | Tuesday, 2:00pm, at the start of the sprint | 30 minutes |
+| Daily scrum | 1:00pm, Wednesday to Saturday. On Tuesdays, 1:30pm, right after planning | 15 minutes |
+| Sprint review | Saturday, 5:00pm, closing day of the sprint | 30 minutes |
+| Sprint retro | Saturday, 5:30pm, after the review | 60 minutes |
 
 Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
