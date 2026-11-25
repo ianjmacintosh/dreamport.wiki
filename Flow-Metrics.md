@@ -26,6 +26,8 @@ Start is defined in [Process Specifics](Process-Specifics#start-of-work). Finish
 
 **Note 2 (PW12):** GitHub doesn't record when Iteration is set, so each child issue (#230–#233) has an "Iteration set" comment with an estimated time. The estimate is the Ready move, the status change in the issue's timeline at 01:22 UTC on Nov 5. #229 has no such comment, so its start is the nearest recorded event, the time it was added to the project. Anyone may mark a time as reconstructed or estimated, based on the evidence.
 
+**Note 4 (absence):** Ian was away from Nov 10 to Nov 19. Items in progress in that period kept their start times, and their elapsed time includes the absence. #231 was In progress from Nov 6 and on hold from Nov 25 (see its timeline comment).
+
 **Note 3 (parent items):** #213 and #229 are goals, not PBIs. They're included so the goal's timing is visible. Their times aren't the sum of their children's.
 
 ## Definition of Done
