@@ -2,16 +2,6 @@
 
 Users can see the Guide's terms before requesting access to a "By Request" Path.
 
-# Work
-
-| Issue | What | Status |
-|---|---|---|
-| [#246](https://github.com/ianjmacintosh/dreamport/issues/246) | A Guide writes their terms for a By Request Path (per version, named "Notes About Getting Access") | Ready |
-| [#247](https://github.com/ianjmacintosh/dreamport/issues/247) | Users see the Guide's terms before they Request | Ready |
-| [#248](https://github.com/ianjmacintosh/dreamport/issues/248) | One Access setting: Closed, By Request, Open (stretch, sub-issue of [#249](https://github.com/ianjmacintosh/dreamport/issues/249)) | Ready |
-
-**In parallel, not part of the goal:** [#243](https://github.com/ianjmacintosh/dreamport/issues/243), moving to a new payment provider. [#244](https://github.com/ianjmacintosh/dreamport/issues/244) is choosing a provider and getting approved before building.
-
 # Calendar
 
 ## Tue, Nov 24
