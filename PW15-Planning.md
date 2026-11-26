@@ -4,16 +4,16 @@ Product Week 15. PW13 and PW14 passed with no sprint (Ian was away Nov 10 to Nov
 
 ## Sprint goal
 
-**Users can see an off-platform payment method and price for paid Paths before buying.**
+**Users can see the Guide's terms before requesting access to a "By Request" Path.**
 
-Dreamport doesn't process this payment. The Guide sets the price and payment method on their Trailhead, and the User pays the Guide outside Dreamport.
+The terms are free text the Guide writes on their Trailhead: what they need from a User before granting access. That could be a price and how to pay, or "send me a message on Instagram". Dreamport doesn't take part in it.
 
-**Checkable at review (Sat Nov 28, 5pm):** with two accounts, a Guide sets a price and a payment method on their Trailhead, and the other account sees both before pressing Request.
+**Checkable at review (Sat Nov 28, 5pm):** with two accounts, a Guide writes terms on a By Request Path's Trailhead, and the other account sees them before pressing Request.
 
 ## PBIs
 
-1. #246: a Guide sets a price and an off-platform payment method on the Trailhead. Prototype round first.
-2. #247: Users see the price and payment method before they Request. Same prototype round.
+1. #246: a Guide writes their terms for a By Request Path, on the Trailhead. Prototype round first.
+2. #247: Users see the Guide's terms before they Request. Same prototype round.
 3. #248: one Access setting with Closed, By Request and Open (stretch).
 
 ## Not in the sprint
