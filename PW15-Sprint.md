@@ -60,7 +60,14 @@ Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes),
 
 ### Planning, Tue Nov 24
 
-Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the evening. The goal and the three PBIs were set, and added to the sprint at 00:01 UTC on Nov 26. Full notes: [PW15 Planning](PW15-Planning).
+Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the evening. The goal and the three PBIs were set, and added to the sprint at 00:01 UTC on Nov 26.
+
+- **Goal:** see [Sprint goal](#sprint-goal). The terms are free text the Guide writes on their Trailhead: what they need from a User before granting access, such as a price and how to pay, or "send me a message on Instagram". Dreamport doesn't take part in it.
+- **PBIs:** #246 (the Guide writes terms, prototype round first), #247 (Users see them before Request, same round), #248 (one Access setting, stretch).
+- **Not in the sprint:**
+  - Editor access and versioning rough edges: parent issue #249, which needs definition before its sub-issues join a sprint.
+  - #228: the older-version Request prompt, with two open decisions.
+  - Payments (#243): in parallel, not part of the goal. #244 is choosing a provider and getting approved before building. #231 and #232 are on hold under it.
 
 ### Daily Scrum, Tue Nov 24
 
@@ -84,8 +91,11 @@ Not held yet.
 
 ### Review, Sat Nov 28
 
-Not held yet. Page: [PW15 Review](PW15-Review).
+Not held yet.
 
 ### Retro, Sat Nov 28
 
-Not held yet. Page, with items to revisit: [PW15 Retro](PW15-Retro).
+Not held yet.
+
+**Items to revisit:**
+- **Event guides for planning, review and retro.** Only the daily scrum has a written format, in Process Specifics. Decide whether to write one process page covering all three, with the agenda and the record each produces (from the PW12 retro, 2026-11-24).
