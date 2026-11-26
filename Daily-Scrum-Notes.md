@@ -21,4 +21,4 @@ Template:
 | Sprint | Daily scrum notes | Planning | Review | Retro |
 |---|---|---|---|---|
 | PW12 (Oct 31 to Nov 7) | [PW12-Daily-Scrum-Notes](PW12-Daily-Scrum-Notes) | [PW12-Planning](PW12-Planning) | [Sprint-Review-PW12](Sprint-Review-PW12) | [Retro-2026-11-07](Retro-2026-11-07) |
-| PW15 (Nov 24 to Nov 28) | [PW15-Daily-Scrum-Notes](PW15-Daily-Scrum-Notes) | [PW15-Planning](PW15-Planning) | [PW15-Review](PW15-Review) | [PW15-Retro](PW15-Retro) |
+| [PW15](PW15-Sprint) (Nov 24 to Nov 28) | [PW15-Daily-Scrum-Notes](PW15-Daily-Scrum-Notes) | [PW15-Planning](PW15-Planning) | [PW15-Review](PW15-Review) | [PW15-Retro](PW15-Retro) |
