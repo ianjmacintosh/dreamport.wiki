@@ -18,30 +18,30 @@
 
 ## Calendar
 
-Times are BRT. Notes: [PW15 Planning](PW15-Planning), [Daily scrums](#daily-scrums) (below), [PW15 Review](PW15-Review), [PW15 Retro](PW15-Retro).
+Times are BRT. Each event links to Google Calendar, and to its notes below.
 
 ### Tue, Nov 24
 
-* 2:30pm: [Planning](https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt)
-* 3:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt)
+* 2:30pm: [Planning](https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt) ([notes](#planning-tue-nov-24))
+* 3:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-tue-nov-24))
 
 ### Wed, Nov 25
 
-* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt)
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-wed-nov-25))
 
 ### Thu, Nov 26
 
-* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt)
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-thu-nov-26))
 
 ### Fri, Nov 27
 
-* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt)
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-fri-nov-27))
 
 ### Sat, Nov 28
 
-* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt)
-* 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt)
-* 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt)
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-sat-nov-28))
+* 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-nov-28))
+* 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-nov-28))
 
 ## Story so far
 
@@ -54,8 +54,38 @@ Times are BRT. Notes: [PW15 Planning](PW15-Planning), [Daily scrums](#daily-scru
   - Stripe work is on hold (#231, #232, #237), under the new payments plan (#243).
   - Editor rough edges go under a parent issue (#249) that needs definition first.
 
-## Daily scrums
+## Event Notes
 
-One entry per daily scrum, oldest first, added after each scrum. Format: [Daily Scrum Notes](Daily-Scrum-Notes).
+Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes), and are added after each scrum.
 
-No daily scrums have been held yet. Tue Nov 24 and Wed Nov 25 were skipped.
+### Planning, Tue Nov 24
+
+Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the evening. The goal and the three PBIs were set, and added to the sprint at 00:01 UTC on Nov 26. Full notes: [PW15 Planning](PW15-Planning).
+
+### Daily Scrum, Tue Nov 24
+
+Skipped.
+
+### Daily Scrum, Wed Nov 25
+
+Skipped.
+
+### Daily Scrum, Thu Nov 26
+
+Not held yet.
+
+### Daily Scrum, Fri Nov 27
+
+Not held yet.
+
+### Daily Scrum, Sat Nov 28
+
+Not held yet.
+
+### Review, Sat Nov 28
+
+Not held yet. Page: [PW15 Review](PW15-Review).
+
+### Retro, Sat Nov 28
+
+Not held yet. Page, with items to revisit: [PW15 Retro](PW15-Retro).
