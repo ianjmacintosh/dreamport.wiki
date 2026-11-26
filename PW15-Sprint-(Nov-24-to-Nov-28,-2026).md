@@ -55,7 +55,14 @@ Skipped.
 
 ## Daily Scrum, Thu Nov 26
 
-Not held yet.
+Held at 1:00pm.
+
+- **Sprint goal:** on track. Nothing has moved yet, which is expected the day after planning.
+- **Plan:** prototype [#246](https://github.com/ianjmacintosh/dreamport/issues/246) and [#247](https://github.com/ianjmacintosh/dreamport/issues/247) together in one round today, then build both together on Friday. One without the other isn't worth much.
+- **Decisions:**
+  - [#248](https://github.com/ianjmacintosh/dreamport/issues/248) stays the stretch item. The editor UI improvements ([#249](https://github.com/ianjmacintosh/dreamport/issues/249)) are the super-stretch.
+  - [#229](https://github.com/ianjmacintosh/dreamport/issues/229) stays open as the feature: Users pay Guides for Paths in Dreamport. It was rewritten without Stripe, is blocked by [#244](https://github.com/ianjmacintosh/dreamport/issues/244), and moved to Backlog. The PW12 Stripe plan is kept in a comment on it.
+- **Flow table:** no change.
 
 ## Daily Scrum, Fri Nov 27
 
