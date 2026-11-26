@@ -1,10 +1,10 @@
-## Sprint goal
+# Sprint goal
 
 **Users can see the Guide's terms before requesting access to a "By Request" Path.**
 
 **Checkable at review (Sat Nov 28, 5pm):** with two accounts, a Guide writes "Notes About Getting Access" on a By Request Path's Trailhead, and the other account sees them before pressing Request.
 
-## Work
+# Work
 
 | Issue | What | Status |
 |---|---|---|
@@ -14,34 +14,34 @@
 
 **In parallel, not part of the goal:** #243, moving to a new payment provider. #244 is choosing a provider and getting approved before building.
 
-## Calendar
+# Calendar
 
 Times are BRT. Each event links to Google Calendar, and to its notes below.
 
-### Tue, Nov 24
+## Tue, Nov 24
 
 * 2:30pm: [Planning](https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt) ([notes](#planning-tue-nov-24))
 * 3:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-tue-nov-24))
 
-### Wed, Nov 25
+## Wed, Nov 25
 
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-wed-nov-25))
 
-### Thu, Nov 26
+## Thu, Nov 26
 
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-thu-nov-26))
 
-### Fri, Nov 27
+## Fri, Nov 27
 
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-fri-nov-27))
 
-### Sat, Nov 28
+## Sat, Nov 28
 
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-sat-nov-28))
 * 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-nov-28))
 * 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-nov-28))
 
-## Story so far
+# Story so far
 
 - **Context:** PW13 and PW14 passed with no sprint. Ian was away Nov 10 to Nov 19. PW12's goal (Users can pay Guides for Paths) wasn't met: Stripe closed Dreamport's account.
 - **Tue Nov 24:** the PW12 review and retro ran. Planning and the daily scrum were scheduled but skipped.
@@ -52,11 +52,11 @@ Times are BRT. Each event links to Google Calendar, and to its notes below.
   - Stripe work is on hold (#231, #232, #237), under the new payments plan (#243).
   - Editor rough edges go under a parent issue (#249) that needs definition first.
 
-## Event Notes
+# Event Notes
 
 Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes), and are added after each scrum.
 
-### Planning, Tue Nov 24
+## Planning, Tue Nov 24
 
 Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the evening. The goal and the three PBIs were set, and added to the sprint at 00:01 UTC on Nov 26.
 
@@ -67,31 +67,31 @@ Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the eveni
   - #228: the older-version Request prompt, with two open decisions.
   - Payments (#243): in parallel, not part of the goal. #244 is choosing a provider and getting approved before building. #231 and #232 are on hold under it.
 
-### Daily Scrum, Tue Nov 24
+## Daily Scrum, Tue Nov 24
 
 Skipped.
 
-### Daily Scrum, Wed Nov 25
+## Daily Scrum, Wed Nov 25
 
 Skipped.
 
-### Daily Scrum, Thu Nov 26
+## Daily Scrum, Thu Nov 26
 
 Not held yet.
 
-### Daily Scrum, Fri Nov 27
+## Daily Scrum, Fri Nov 27
 
 Not held yet.
 
-### Daily Scrum, Sat Nov 28
+## Daily Scrum, Sat Nov 28
 
 Not held yet.
 
-### Review, Sat Nov 28
+## Review, Sat Nov 28
 
 Not held yet.
 
-### Retro, Sat Nov 28
+## Retro, Sat Nov 28
 
 Not held yet.
 

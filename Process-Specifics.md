@@ -34,7 +34,7 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Daily table update:** at the start of each daily scrum, before the item-by-item walk, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
 
-**Record:** after each daily scrum, the scrum master writes a short note: the date, what the Flow-Metrics update changed (rows added, times set, or nothing), the sprint goal status, and any decisions. The note goes in the "Event Notes" section of the sprint's page (for example [PW15 Sprint](PW15-Sprint)), oldest first, so the next scrum can start from it. The format is on [Daily Scrum Notes](Daily-Scrum-Notes).
+**Record:** after each daily scrum, the scrum master writes a short note: the date, what the Flow-Metrics update changed (rows added, times set, or nothing), the sprint goal status, and any decisions. The note goes in the "Event Notes" section of the sprint's page (for example [PW15 Sprint](PW15-Sprint-(Nov-24-to-Nov-28,-2026))), oldest first, so the next scrum can start from it. The format is on [Daily Scrum Notes](Daily-Scrum-Notes).
 
 **Decisions:** the daily scrum doesn't settle decisions that need the product owner's confirmation. Those go to the planning page or the issue, after Ian confirms them.
 
