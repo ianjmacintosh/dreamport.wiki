@@ -29,10 +29,18 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 1. **Sprint goal.** Start by revisiting the sprint goal. Is it at risk?
 2. **Work in progress.** Review each item in progress, one at a time, and agree what will happen to it today.
 3. **Next work.** If a developer has availability, the team decides together what to start next.
+4. **Changes check.** One quick question listing the changes the scrum master is about to make to the flow table and the board, for example: "I'll add #246's finish time and move #247 to In review. Any changes?" The developers adjust the list, then the scrum master makes the changes. See "Daily table update" and "Upkeep".
+5. **Close.** Once the plan is set, the scrum master announces "Daily scrum is over" with the time.
 
 **Tracking:** the team records each item's issue number, start time, and finish time in [Flow-Metrics](Flow-Metrics).
 
-**Daily table update:** at the start of each daily scrum, before the item-by-item walk, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
+**Daily table update:** at the end of each daily scrum, in the changes check, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
+
+**Upkeep:** the changes check also covers simple board fixes: a sprint item whose work is finished but isn't closed, an item added to the sprint but not marked correctly, or an item outside the sprint whose status is clearly wrong. Anything bigger (rewrites, labels, blocking links) goes on a list for backlog refinement, not into the scrum.
+
+**Facilitation:**
+- Lead with the question. Give context only if it's needed to answer.
+- Check the clock before announcing any time, and check the close against the 15-minute timebox.
 
 **Record:** after each daily scrum, the scrum master writes a short note: the date, what the Flow-Metrics update changed (rows added, times set, or nothing), the sprint goal status, and any decisions. The note goes in the "Event Notes" section of the sprint's page (for example [PW15 Sprint](PW15-Sprint-(Nov-24-to-Nov-28,-2026))), oldest first, so the next scrum can start from it. The format is on [Daily Scrum Notes](Daily-Scrum-Notes).
 
