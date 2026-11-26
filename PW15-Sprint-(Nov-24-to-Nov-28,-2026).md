@@ -35,7 +35,7 @@ Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes),
 
 Scheduled Tue Nov 24, 2:30pm, but skipped that day. Held Wed Nov 25 in the evening. The goal and the three PBIs were set, and added to the sprint at 00:01 UTC on Nov 26.
 
-- **Goal:** Users can see the Guide's terms before requesting access to a "By Request" Path. The terms are free text the Guide writes on their Trailhead: what they need from a User before granting access, such as a price and how to pay, or "send me a message on Instagram". Dreamport doesn't take part in it.
+- **Goal:** Users can see the Guide's terms before requesting access to a "By Request" Path.
 - **PBIs:**
   - [#246](https://github.com/ianjmacintosh/dreamport/issues/246): the Guide writes their terms. Prototype round first.
   - [#247](https://github.com/ianjmacintosh/dreamport/issues/247): Users see the terms before they Request. Same prototype round.
