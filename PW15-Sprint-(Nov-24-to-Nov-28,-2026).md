@@ -1,5 +1,3 @@
-# PW15 Sprint (Nov 24 to Nov 28, 2026)
-
 ## Sprint goal
 
 **Users can see the Guide's terms before requesting access to a "By Request" Path.**
