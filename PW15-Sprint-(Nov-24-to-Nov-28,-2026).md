@@ -1,8 +1,6 @@
-# Sprint goal
+# Sprint Goal
 
-**Users can see the Guide's terms before requesting access to a "By Request" Path.**
-
-**Checkable at review (Sat Nov 28, 5pm):** with two accounts, a Guide writes "Notes About Getting Access" on a By Request Path's Trailhead, and the other account sees them before pressing Request.
+Users can see the Guide's terms before requesting access to a "By Request" Path.
 
 # Work
 
@@ -15,8 +13,6 @@
 **In parallel, not part of the goal:** #243, moving to a new payment provider. #244 is choosing a provider and getting approved before building.
 
 # Calendar
-
-Times are BRT. Each event links to Google Calendar, and to its notes below.
 
 ## Tue, Nov 24
 
@@ -40,17 +36,6 @@ Times are BRT. Each event links to Google Calendar, and to its notes below.
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-sat-nov-28))
 * 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-nov-28))
 * 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-nov-28))
-
-# Story so far
-
-- **Context:** PW13 and PW14 passed with no sprint. Ian was away Nov 10 to Nov 19. PW12's goal (Users can pay Guides for Paths) wasn't met: Stripe closed Dreamport's account.
-- **Tue Nov 24:** the PW12 review and retro ran. Planning and the daily scrum were scheduled but skipped.
-- **Wed Nov 25:** the daily scrum was skipped. Planning ran in the evening: the goal and the three PBIs were set, and they were added to the sprint at 00:01 UTC on Nov 26 (21:01 BRT, Nov 25).
-- **Decisions in planning:**
-  - Access becomes one setting with Closed, By Request and Open. Paid stays hidden until payments are integrated.
-  - The Guide's terms are free text, set per version, named "Notes About Getting Access".
-  - Stripe work is on hold (#231, #232, #237), under the new payments plan (#243).
-  - Editor rough edges go under a parent issue (#249) that needs definition first.
 
 # Event Notes
 
