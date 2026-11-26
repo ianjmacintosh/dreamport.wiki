@@ -16,15 +16,32 @@
 
 **In parallel, not part of the goal:** #243, moving to a new payment provider. #244 is choosing a provider and getting approved before building.
 
-## Events
+## Calendar
 
-Times are BRT. Each event links to its Google Calendar event.
+Times are BRT. Notes: [PW15 Planning](PW15-Planning), [Daily scrums](#daily-scrums) (below), [PW15 Review](PW15-Review), [PW15 Retro](PW15-Retro).
 
-| Sun 22 | Mon 23 | Tue 24 | Wed 25 | Thu 26 | Fri 27 | Sat 28 |
-|---|---|---|---|---|---|---|
-| Off | Off | <ul><li><a href="https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt">Planning, 2:30pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt">Daily scrum, 3:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt">Review, 5:00pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt">Retro, 5:30pm</a></li></ul> |
+### Tue, Nov 24
 
-Notes: [PW15 Planning](PW15-Planning), [Daily scrums](#daily-scrums) (below), [PW15 Review](PW15-Review), [PW15 Retro](PW15-Retro).
+* 2:30pm: [Planning](https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt)
+* 3:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt)
+
+### Wed, Nov 25
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt)
+
+### Thu, Nov 26
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt)
+
+### Fri, Nov 27
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt)
+
+### Sat, Nov 28
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt)
+* 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt)
+* 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt)
 
 ## Story so far
 
