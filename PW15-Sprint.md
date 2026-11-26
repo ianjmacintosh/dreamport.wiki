@@ -18,12 +18,13 @@
 
 ## Events
 
-| Event | When (BRT) | Notes |
-|---|---|---|
-| Planning | Tue Nov 24, 2:30pm | [PW15 Planning](PW15-Planning) |
-| Daily scrums | 1:00pm Wed to Sat; Tue 3:00pm after planning | [Daily scrums](#daily-scrums), below |
-| Review | Sat Nov 28, 5:00pm | [PW15 Review](PW15-Review) |
-| Retro | Sat Nov 28, 5:30pm, 60 minutes | [PW15 Retro](PW15-Retro) |
+Times are BRT. Each event links to its Google Calendar event.
+
+| Sun 22 | Mon 23 | Tue 24 | Wed 25 | Thu 26 | Fri 27 | Sat 28 |
+|---|---|---|---|---|---|---|
+| Off | Off | <ul><li><a href="https://calendar.google.com/calendar/event?eid=ODJpNHFoc2hyaTNqcTNnazZscHBwOGVkZTAgaWFuam1hY2ludG9zaEBt">Planning, 2:30pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=Ym44a3U5bTZsYmhoYTVxNGd2bDByN3Y2b2sgaWFuam1hY2ludG9zaEBt">Daily scrum, 3:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=Ym5vOGg0Nmowa29qbWQ3Y3E1Z3A0M2d1NGMgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=YzBwczI1NWpiaXV0azloYWMydHRjdGFrcTQgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=bnFhZWx2a2hyaHE1ZWNkMmQzbmZnNWoxdGsgaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li></ul> | <ul><li><a href="https://calendar.google.com/calendar/event?eid=aGVqbWthbTYxbXR2ZDVnOWo3bnRocjBvcm8gaWFuam1hY2ludG9zaEBt">Daily scrum, 1:00pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=NWU3MmJjcnZxcDJxODRlbmVxdDRtNG05c28gaWFuam1hY2ludG9zaEBt">Review, 5:00pm</a></li><li><a href="https://calendar.google.com/calendar/event?eid=OXM5NjhjaDUwOXRkMGV0amhlaG5tbzJvM2MgaWFuam1hY2ludG9zaEBt">Retro, 5:30pm</a></li></ul> |
+
+Notes: [PW15 Planning](PW15-Planning), [Daily scrums](#daily-scrums) (below), [PW15 Review](PW15-Review), [PW15 Retro](PW15-Retro).
 
 ## Story so far
 
