@@ -1,10 +1,10 @@
 # Daily Scrum Notes
 
-The index for the daily scrum record. Each sprint has its own ledger, and the sprint's other events have their own pages.
+The format for daily scrum notes, and an index of each sprint's pages. From PW15 on, daily scrum notes go in the "Daily scrums" section of the sprint's page.
 
 ## How each entry is written
 
-Each entry goes in its sprint's ledger, newest first, after the scrum, as [Process Specifics](Process-Specifics#daily-scrum) describes. Times are BRT, and the Flow-Metrics note gives the UTC time of each change.
+Each entry goes in the "Daily scrums" section of its sprint's page, oldest first (top to bottom), after the scrum, as [Process Specifics](Process-Specifics#daily-scrum) describes. Times are BRT, and the Flow-Metrics note gives the UTC time of each change.
 
 Template:
 
@@ -21,4 +21,4 @@ Template:
 | Sprint | Daily scrum notes | Planning | Review | Retro |
 |---|---|---|---|---|
 | PW12 (Oct 31 to Nov 7) | [PW12-Daily-Scrum-Notes](PW12-Daily-Scrum-Notes) | [PW12-Planning](PW12-Planning) | [Sprint-Review-PW12](Sprint-Review-PW12) | [Retro-2026-11-07](Retro-2026-11-07) |
-| [PW15](PW15-Sprint) (Nov 24 to Nov 28) | [PW15-Daily-Scrum-Notes](PW15-Daily-Scrum-Notes) | [PW15-Planning](PW15-Planning) | [PW15-Review](PW15-Review) | [PW15-Retro](PW15-Retro) |
+| [PW15](PW15-Sprint) (Nov 24 to Nov 28) | [PW15 Sprint, Daily scrums](PW15-Sprint#daily-scrums) | [PW15-Planning](PW15-Planning) | [PW15-Review](PW15-Review) | [PW15-Retro](PW15-Retro) |

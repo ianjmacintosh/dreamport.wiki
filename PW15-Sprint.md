@@ -21,7 +21,7 @@
 | Event | When (BRT) | Notes |
 |---|---|---|
 | Planning | Tue Nov 24, 2:30pm | [PW15 Planning](PW15-Planning) |
-| Daily scrums | 1:00pm Wed to Sat; Tue 3:00pm after planning | [PW15 Daily Scrum Notes](PW15-Daily-Scrum-Notes) |
+| Daily scrums | 1:00pm Wed to Sat; Tue 3:00pm after planning | [Daily scrums](#daily-scrums), below |
 | Review | Sat Nov 28, 5:00pm | [PW15 Review](PW15-Review) |
 | Retro | Sat Nov 28, 5:30pm, 60 minutes | [PW15 Retro](PW15-Retro) |
 
@@ -35,3 +35,9 @@
   - The Guide's terms are free text, set per version, named "Notes About Getting Access".
   - Stripe work is on hold (#231, #232, #237), under the new payments plan (#243).
   - Editor rough edges go under a parent issue (#249) that needs definition first.
+
+## Daily scrums
+
+One entry per daily scrum, oldest first, added after each scrum. Format: [Daily Scrum Notes](Daily-Scrum-Notes).
+
+No daily scrums have been held yet. Tue Nov 24 and Wed Nov 25 were skipped.
