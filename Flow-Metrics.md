@@ -19,6 +19,9 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #231 | 2026-11-05 01:22 UTC | | See note 2 |
 | #232 | 2026-11-05 01:22 UTC | | See note 2 |
 | #233 | 2026-11-05 01:22 UTC | 2026-11-06 22:46 UTC | See note 2 |
+| #246 | 2026-11-26 00:01 UTC | | |
+| #247 | 2026-11-26 00:01 UTC | | |
+| #248 | 2026-11-26 00:01 UTC | | |
 
 Start is defined in [Process Specifics](Process-Specifics#start-of-work). Finish is the time the item's status became Done.
 
