@@ -66,7 +66,16 @@ Held at 1:00pm.
 
 ## Daily Scrum, Fri Nov 27
 
-Not held yet.
+Held at 10:35pm, late. It wasn't held at the scheduled 1:00pm. It closed at 10:47pm, inside the timebox.
+
+- **Flow table:** no change.
+- **Sprint goal:** on track. PR [#253](https://github.com/ianjmacintosh/dreamport/pull/253) covers [#246](https://github.com/ianjmacintosh/dreamport/issues/246) and [#247](https://github.com/ianjmacintosh/dreamport/issues/247) and meets the goal once it merges.
+- **Work in progress:**
+  - [#246](https://github.com/ianjmacintosh/dreamport/issues/246) and [#247](https://github.com/ianjmacintosh/dreamport/issues/247): In review in PR #253, with checks passing. After the scrum, Ian and an agent apply the migration to staging and merge it.
+  - [#248](https://github.com/ianjmacintosh/dreamport/issues/248): starts Saturday, not today.
+- **Decisions:**
+  - Nothing outranks #248 for the goal. PR [#251](https://github.com/ianjmacintosh/dreamport/pull/251) ([#250](https://github.com/ianjmacintosh/dreamport/issues/250)) is a small merge worth clearing alongside #253.
+  - Board: [#232](https://github.com/ianjmacintosh/dreamport/issues/232) moved from Ready to Backlog. It's on hold under [#244](https://github.com/ianjmacintosh/dreamport/issues/244).
 
 ## Daily Scrum, Sat Nov 28
 
