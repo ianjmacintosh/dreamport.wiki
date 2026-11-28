@@ -26,7 +26,7 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
 
 **Order:**
-1. **Sprint goal.** Start by revisiting the sprint goal. Is it at risk?
+1. **Sprint goal.** Start by revisiting the sprint goal. Say when the sprint closes and how many working days are left, then ask: is the goal at risk?
 2. **Work in progress.** Review each item in progress, one at a time, and agree what will happen to it today.
 3. **Next work.** If a developer has availability, the team decides together what to start next.
 4. **Changes check.** One quick question listing the changes the scrum master is about to make to the flow table and the board, for example: "I'll add #246's finish time and move #247 to In review. Any changes?" The developers adjust the list, then the scrum master makes the changes. See "Daily table update" and "Upkeep".
