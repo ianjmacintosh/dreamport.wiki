@@ -83,7 +83,24 @@ Not held yet.
 
 ## Review, Sat Nov 28
 
-Not held yet.
+Held late, on Tue Dec 1, 3:04pm to 3:35pm BRT. The timebox ran out after the goal result, so the findings sort and direction ran in an ad-hoc session right after, 3:36pm to 3:47pm. Not recorded on video.
+
+**Goal result:** met. A Guide writes Notes About Getting Access on a By Request Path, and a User reads them before requesting access. Live on production since Nov 27 (PR #253, #246 and #247). Walked through on production with Ian's Guide account and a new User account.
+
+**Release notes:** [v0.8.0: Discretional Access](https://github.com/ianjmacintosh/dreamport/releases/tag/v0.8.0)
+
+**Walkthrough findings:**
+- Signed in, the homepage still shows the sales page: filed as [#254](https://github.com/ianjmacintosh/dreamport/issues/254).
+- Clicking Pathfinder or a Path shows nothing for several seconds: filed as [#255](https://github.com/ianjmacintosh/dreamport/issues/255).
+- "Original path" is a confusing name: filed as [#256](https://github.com/ianjmacintosh/dreamport/issues/256).
+- In the Path editor: "n/a" too far from its heading; Open/Closed easy to confuse with By Request; the version notice sits above the notes instead of below; the versioning and publishing workflow is confusing; no clear way to reach the public Path page. All folded into [#249](https://github.com/ianjmacintosh/dreamport/issues/249) as problems for the editor overhaul, not fixes for the current screen.
+
+**Direction:**
+- **Vision (open):** people with product ideas get a place to keep them and a clear way to build them instead of floundering alone, so more people make better apps. Ian also sees Paths serving any goal (fitness, relationships, career). Whether the vision is product ideas or any goal is undecided.
+- **Next:** the Path editor overhaul ([#249](https://github.com/ianjmacintosh/dreamport/issues/249)) first; one Access setting ([#248](https://github.com/ianjmacintosh/dreamport/issues/248)) second.
+- **Open for planning:** write down the product vision.
+
+**For the retro:** what to do when the agenda outruns the timebox; there's no standing test User account in production.
 
 ## Retro, Sat Nov 28
 
