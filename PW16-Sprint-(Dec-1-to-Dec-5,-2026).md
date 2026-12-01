@@ -2,7 +2,7 @@
 
 A Guide can update and publish a path intuitively, without warnings and confusing dialog windows.
 
-# Calendar
+# Scheduled Events
 
 ## Tue, Dec 1
 
