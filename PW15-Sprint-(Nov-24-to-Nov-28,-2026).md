@@ -2,7 +2,9 @@
 
 Users can see the Guide's terms before requesting access to a "By Request" Path.
 
-# Calendar
+> ✅ This goal was **MET**, as determined during Sprint Review!
+
+# Scheduled Events
 
 ## Tue, Nov 24
 
