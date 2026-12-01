@@ -2,7 +2,7 @@
 
 Users can see the Guide's terms before requesting access to a "By Request" Path.
 
-> ✅ This goal was **MET**, as determined during Sprint Review!
+> ✅ This goal was **achieved**, as determined during Sprint Review!
 
 # Scheduled Events
 
