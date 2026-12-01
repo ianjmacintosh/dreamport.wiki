@@ -104,7 +104,21 @@ Held late, on Tue Dec 1, 3:04pm to 3:35pm BRT. The timebox ran out after the goa
 
 ## Retro, Sat Nov 28
 
-Not held yet.
+Held late, on Tue Dec 1, 3:54pm to 4:04pm BRT.
 
-**Items to revisit:**
-- **Event guides for planning, review and retro.** Only the daily scrum has a written format, in Process Specifics. Decide whether to write one process page covering all three, with the agenda and the record each produces (from the PW12 retro, 2026-11-24).
+**Last retro's change:** move the sprint events to Google Calendar, with Claude maintaining the invitations and writing notes after each event. **Worked.** Every PW15 event was on the calendar with reminders, and each event that was held has a note. Events still slipped: 2 of 5 daily scrums were held, and planning, review and retro ran late. Ian puts that down to family health issues and a holiday, not the calendar. The calendar invitations continue.
+
+**What went well:** an achievable goal that made the product more useful, done in the one working day there was.
+
+**What didn't go well:**
+- The stretch goals (#248, #249) weren't started.
+- Events didn't happen on schedule.
+- Planning didn't check whether the week's schedule was realistic. Ian suspected it would be hard and planned as if it wouldn't be.
+
+**Flagged topics:**
+- **Event guides:** daily scrum and review are written; the retro section comes from this retro. Planning runs with the scrumbutt planning skill at PW16, and its section is written from that run.
+- **Agenda outruns the timebox:** hard stop, then the scrum master asks when to cover the rest. The scrum master gives a halfway check and nudges when an event falls behind. Added to Process Specifics.
+- **Test User account in production:** User steps in the review use Ian's personal Gmail account. The address stays out of the wiki.
+- **#248 and #249 not started:** one working day; nothing more to add.
+
+**One change for PW16:** planning checks capacity before committing: which days Ian can really work, what's already on the calendar (family, holidays, travel), and whether each event's slot is realistic. The goal and stretch items are sized to that.

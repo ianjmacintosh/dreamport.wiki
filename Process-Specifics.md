@@ -6,7 +6,7 @@ This page explains how this project's process works. "Process" includes things l
 
 # Events
 
-All events are stored as calendar events with reminders, on Google Calendar. All times are BRT (Rio).
+All events are stored as calendar events with reminders, on Google Calendar. The scrum master creates and updates the invitations. All times are BRT (Rio).
 
 | Event | When | Length |
 |---|---|---|
@@ -17,9 +17,9 @@ All events are stored as calendar events with reminders, on Google Calendar. All
 
 Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
-## Daily scrum
+**Timeboxes:** each event ends at its scheduled length, even if its agenda isn't finished. At the halfway point, the scrum master says how much time is left and which steps remain, and nudges things along whenever the event is falling behind. If time runs out, the scrum master announces the close and asks when to cover the rest. Anything left over goes in the event's record as open.
 
-**Timebox:** it ends at the scheduled length (see Events), even if the plan isn't finished.
+## Daily scrum
 
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
 
@@ -46,14 +46,12 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 ## Sprint review
 
-**Timebox:** it ends at the scheduled length (see Events), even if it isn't finished. Anything left over goes in the record as open.
-
 **Before:** the sprint's release is published on GitHub. The scrum master can draft it from the merged PRs, and the product owner approves it. If nothing shipped, the record says "No release" and the review goes ahead. The scrum master also gathers the goal, the release link, and any shipped work that might be worth a walkthrough.
 
 **Order:**
 1. **Recorded demo (optional).** The scrum master asks every time: record this walkthrough? If yes, the recording is the walkthrough, not a separate demo, and the record links to it.
 2. **Sprint goal and its value.** The scrum master reads the goal. The product owner says what it gives users.
-3. **Walkthrough.** The product owner drives, on production, as a real user: a Guide account for Guide steps, a normal account for User steps. The goal's flow comes first, then any other shipped work that's interesting and practical to demo. Typo fixes and edge-case bugs usually aren't. The product owner types what they see as they go; the scrum master notes each rough edge in a sentence, without discussion.
+3. **Walkthrough.** The product owner drives, on production, as a real user: a Guide account for Guide steps, the product owner's personal Gmail account for User steps. The goal's flow comes first, then any other shipped work that's interesting and practical to demo. Typo fixes and edge-case bugs usually aren't. The product owner types what they see as they go; the scrum master notes each rough edge in a sentence, without discussion.
 4. **Goal result.** Based on the walkthrough, the product owner calls it: met, partly met, or not met.
 5. **Findings.** The scrum master reads the rough edges back. The product owner sorts each one: file it (the scrum master files it with `needs-triage`), fold it into an existing issue, or drop it.
 6. **Direction.** The product owner says where the product goes next, and the scrum master lists what's open for planning. An unfinished item comes up only if it matters to the direction. This feeds planning; it doesn't set the next goal.
@@ -70,6 +68,22 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 - **Direction:** where the product goes next, and what's open for planning.
 
 If the review was held late, the record says so.
+
+## Sprint retro
+
+**Before:** the scrum master gathers last retro's one change, word for word, and the facts on whether it happened (the calendar, the event notes, the board). It also gathers the topics flagged for this retro during the sprint: the sprint page's Retro slot, and anything the review set aside.
+
+**Order:**
+1. **Last retro's change.** The scrum master reads the change and the facts. The team says whether it worked.
+2. **What went well.**
+3. **What didn't go well.**
+4. **Flagged topics.** One at a time, each with a short outcome: a decision, a change for later, or nothing to do.
+5. **One change.** The team picks exactly one change for the next sprint.
+6. **Close.** The scrum master announces "Sprint retro is over" with the time.
+
+**Facilitation:** same as the daily scrum. Lead with the question, and check the clock before announcing any time. One question at a time, in plain words; agenda headings aren't questions.
+
+**Record:** after the retro, the scrum master writes the record in the Retro slot of the sprint page's "Event Notes": last retro's change and whether it worked, what went well, what didn't, each flagged topic and its outcome, and the one change. Process changes the team agreed go into this page, after the product owner confirms the wording.
 
 # Flow metrics
 
