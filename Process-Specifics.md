@@ -19,9 +19,7 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 ## Daily scrum
 
-**When:** 1pm, Wednesday to Saturday. On Tuesdays it's 1:30pm, right after planning.
-
-**Length:** 15 minutes. It ends at 15 minutes, even if the plan isn't finished.
+**Timebox:** it ends at the scheduled length (see Events), even if the plan isn't finished.
 
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
 
@@ -40,11 +38,38 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Facilitation:**
 - Lead with the question. Give context only if it's needed to answer.
-- Check the clock before announcing any time, and check the close against the 15-minute timebox.
+- Check the clock before announcing any time, and check the close against the timebox.
 
 **Record:** after each daily scrum, the scrum master writes a short note: the date, what the Flow-Metrics update changed (rows added, times set, or nothing), the sprint goal status, and any decisions. The note goes in the "Event Notes" section of the sprint's page (for example [PW15 Sprint](PW15-Sprint-(Nov-24-to-Nov-28,-2026))), oldest first, so the next scrum can start from it. The format is on [Daily Scrum Notes](Daily-Scrum-Notes).
 
 **Decisions:** the daily scrum doesn't settle decisions that need the product owner's confirmation. Those go to the planning page or the issue, after Ian confirms them.
+
+## Sprint review
+
+**Timebox:** it ends at the scheduled length (see Events), even if it isn't finished. Anything left over goes in the record as open.
+
+**Before:** the sprint's release is published on GitHub. The scrum master can draft it from the merged PRs, and the product owner approves it. If nothing shipped, the record says "No release" and the review goes ahead. The scrum master also gathers the goal, the release link, and any shipped work that might be worth a walkthrough.
+
+**Order:**
+1. **Recorded demo (optional).** The scrum master asks every time: record this walkthrough? If yes, the recording is the walkthrough, not a separate demo, and the record links to it.
+2. **Sprint goal and its value.** The scrum master reads the goal. The product owner says what it gives users.
+3. **Walkthrough.** The product owner drives, on production, as a real user: a Guide account for Guide steps, a normal account for User steps. The goal's flow comes first, then any other shipped work that's interesting and practical to demo. Typo fixes and edge-case bugs usually aren't. The product owner types what they see as they go; the scrum master notes each rough edge in a sentence, without discussion.
+4. **Goal result.** Based on the walkthrough, the product owner calls it: met, partly met, or not met.
+5. **Findings.** The scrum master reads the rough edges back. The product owner sorts each one: file it (the scrum master files it with `needs-triage`), fold it into an existing issue, or drop it.
+6. **Direction.** The product owner says where the product goes next, and the scrum master lists what's open for planning. An unfinished item comes up only if it matters to the direction. This feeds planning; it doesn't set the next goal.
+7. **Close.** The scrum master announces "Sprint review is over" with the time.
+
+**Not in the review:** flow table and board updates (the daily scrum does those) and a walk through unfinished items (the retro can take that).
+
+**Facilitation:** same as the daily scrum. Lead with the question, and check the clock before announcing any time.
+
+**Record:** after the review, the scrum master writes the record in the Review slot of the sprint page's "Event Notes", with four sections:
+- **Goal result:** met, partly met, or not met, and where it's live.
+- **Release notes:** a link to the sprint's GitHub release, or "No release."
+- **Walkthrough findings:** each rough edge and its outcome, with an issue link where there is one.
+- **Direction:** where the product goes next, and what's open for planning.
+
+If the review was held late, the record says so.
 
 # Flow metrics
 
