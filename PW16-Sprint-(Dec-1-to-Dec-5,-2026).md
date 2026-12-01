@@ -1,0 +1,73 @@
+# Sprint Goal
+
+A Guide can update and publish a path intuitively, without warnings and confusing dialog windows.
+
+# Calendar
+
+## Tue, Dec 1
+
+* 5:11pm: [Planning](https://calendar.google.com/calendar/event?eid=OW9lamowbDI3MTNtazRpYjBzbHBuMTg5NjQgaWFuam1hY2ludG9zaEBt) ([notes](#planning-tue-dec-1))
+
+## Wed, Dec 2
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=NGZwNHE3dmc1N3JyMWNic2d2YWUxMDVoZ28gaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-wed-dec-2))
+
+## Thu, Dec 3
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Zjd0MGQwYWxsdnM4a245OTdxcTk1cGljM2cgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-thu-dec-3))
+
+## Fri, Dec 4
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=MDAxdGV1N3MydGhkbDBtdWNmYXEyZnJjaWMgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-fri-dec-4))
+
+## Sat, Dec 5
+
+* 7:00pm: [Review](https://calendar.google.com/calendar/event?eid=cmgzMnJkYzU2dTJwdmU3djJpcG44Z3FwcmsgaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-dec-5))
+* 7:30pm: [Retro](https://calendar.google.com/calendar/event?eid=c2ZxNDRycGdzMmZhbmFranR1ZzNpdnBscXMgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-dec-5))
+
+# Event Notes
+
+Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes), and are added after each scrum.
+
+## Planning, Tue Dec 1
+
+Scheduled 2:00pm, held 5:11pm to 5:44pm, 3 minutes over the 30-minute timebox. Run with the scrumbutt planning skill.
+
+- **Capacity:** Wed, Thu and Fri are full days. Saturday has family obligations, so any work is in the morning or at night. No Saturday daily scrum; the review and retro move to 7:00pm to 8:00pm, with the retro cut to 30 minutes for this sprint.
+- **Goal:** A Guide can update and publish a path intuitively, without warnings and confusing dialog windows.
+- **PBIs:**
+  - [#259](https://github.com/ianjmacintosh/dreamport/issues/259): prototype the Path editor overhaul and pick a design. The variants solve every editor problem flagged so far. Prototype round on Wednesday with Emil Kowalski's prototyping skills; if they don't work out, other skills.
+  - [#260](https://github.com/ianjmacintosh/dreamport/issues/260): build the picked design's updating and publishing. Blocked by #259. Thursday and Friday.
+  - [#248](https://github.com/ianjmacintosh/dreamport/issues/248): one Access setting, Closed, By Request and Open. Stretch, carried over from PW15, not started.
+- **Notes:**
+  - The versioning problems Ian named: the Manage Versions screen is clunky; changing the Notes About Getting Access shows a message that the old notes are still displayed; the Guide has to pick which version to publish, and several versions can be published at once.
+  - #259 and #260 are sub-issues of [#249](https://github.com/ianjmacintosh/dreamport/issues/249), the editor overhaul.
+  - Iteration set to PW16 on #248, #259 and #260 at 2026-12-01 20:45 UTC. The flow table isn't updated until the start-time question below is settled.
+  - **For PW17 planning:** Ian travels Tue Dec 8 to Thu Dec 10, is back Fri Dec 11, and is mostly unavailable Sat Dec 12.
+
+## Daily Scrum, Tue Dec 1
+
+Skipped. Planning ran after the 1:30pm slot.
+
+## Daily Scrum, Wed Dec 2
+
+Not held yet.
+
+## Daily Scrum, Thu Dec 3
+
+Not held yet.
+
+## Daily Scrum, Fri Dec 4
+
+Not held yet.
+
+## Review, Sat Dec 5
+
+Not held yet.
+
+## Retro, Sat Dec 5
+
+Not held yet.
+
+**Flagged for this retro:**
+- **When an item starts:** Process Specifics starts the clock when an item's Iteration matches a started iteration (Ian's Nov 5 edit: "Ready is not a separate stage"). That gave #248 a start of Nov 26 though no work began. Proposal from planning: record two moments, **Committed** (joins an active sprint, useful for stakeholders) and **Started** (moves to In progress). Also: the Flow-Metrics link to `Process-Specifics#start-of-work` is broken.
