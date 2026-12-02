@@ -34,16 +34,17 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Daily table update:** at the end of each daily scrum, in the changes check, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
 
-In the changes check, the scrum master shows the proposed flow-table changes as a table drawn with box-drawing characters, one row per item that changes, with columns PBI, Title, Start, Finish and Add'l notes. The notes say what's changing and why. For example:
+In the changes check, the scrum master shows the proposed flow-table changes as a table drawn with box-drawing characters, one row per item that changes, with columns PBI, Title, Start, Finish and Add'l notes. The notes say what's changing and why. The table stays under 80 characters wide so it doesn't break in a terminal: titles and notes wrap inside their cells, and each timestamp takes two lines, date then time. For example:
 
 ```
-┌─────┬───────────────────────────────┬──────────────────────┬──────────────────────┬──────────────────────────────────┐
-│ PBI │ Title                         │ Start                │ Finish               │ Add'l notes                      │
-├─────┼───────────────────────────────┼──────────────────────┼──────────────────────┼──────────────────────────────────┤
-│ 246 │ Trailhead: a Guide writes     │ 2026-11-26 00:01 UTC │ 2026-11-28 01:53 UTC │ Adding the finish time, when the │
-│     │ their terms for a By Request  │                      │                      │ work was merged and closed       │
-│     │ Path                          │                      │                      │                                  │
-└─────┴───────────────────────────────┴──────────────────────┴──────────────────────┴──────────────────────────────────┘
+┌─────┬────────────────────┬────────────┬────────────┬────────────────────┐
+│ PBI │ Title              │ Start      │ Finish     │ Add'l notes        │
+├─────┼────────────────────┼────────────┼────────────┼────────────────────┤
+│ 246 │ Trailhead: a Guide │ 2026-11-26 │ 2026-11-28 │ Adding the finish  │
+│     │ writes their terms │ 00:01 UTC  │ 01:53 UTC  │ time, when the     │
+│     │ for a By Request   │            │            │ work was merged    │
+│     │ Path               │            │            │ and closed         │
+└─────┴────────────────────┴────────────┴────────────┴────────────────────┘
 ```
 
 Board changes are listed below the table. The table on [Flow-Metrics](Flow-Metrics) keeps its own format.
@@ -52,6 +53,7 @@ Board changes are listed below the table. The table on [Flow-Metrics](Flow-Metri
 
 **Facilitation:**
 - Lead with the question. Give context only if it's needed to answer.
+- Name PBIs by their short title, not just their number: "the Path editor prototype (#259)", not "#259". Nobody should have to memorize ticket numbers to follow along.
 - Check the clock before announcing any time, and check the close against the timebox.
 
 **Record:** after each daily scrum, the scrum master writes a short note: the date, what the Flow-Metrics update changed (rows added, times set, or nothing), the sprint goal status, and any decisions. The note goes in the "Event Notes" section of the sprint's page (for example [PW15 Sprint](PW15-Sprint-(Nov-24-to-Nov-28,-2026))), oldest first, so the next scrum can start from it. The format is on [Daily Scrum Notes](Daily-Scrum-Notes).
