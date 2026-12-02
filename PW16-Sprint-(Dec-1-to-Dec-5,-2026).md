@@ -51,7 +51,15 @@ Skipped. Planning ran after the 1:30pm slot.
 
 ## Daily Scrum, Wed Dec 2
 
-Not held yet.
+Scheduled 1:00pm, held 1:26pm to 1:30pm, inside the 15-minute timebox.
+
+- **Flow table:** finish times added for #246 and #247 (2026-11-28 01:53 UTC). No start rows for #259 or #260, held until the retro settles when an item starts.
+- **Sprint goal:** on track, not at risk. The first prototype round (four variants, Tuesday night) didn't produce a design Ian likes. #259 needs more exploration than one round of AI-generated options.
+- **Work in progress:**
+  - [#259](https://github.com/ianjmacintosh/dreamport/issues/259): Ian works on it all day until a design feels right.
+  - [#257](https://github.com/ianjmacintosh/dreamport/issues/257) (outside the sprint): a break task between #259 sessions. PR #258 is open and green. Moved from In progress to In review.
+- **Next work:** none. #260 stays blocked until #259 is done.
+- **Decisions:** none.
 
 ## Daily Scrum, Thu Dec 3
 
