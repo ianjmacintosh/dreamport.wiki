@@ -34,6 +34,20 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Daily table update:** at the end of each daily scrum, in the changes check, the scrum master updates [Flow-Metrics](Flow-Metrics) from GitHub. It adds any items that have finished since the last update (their Done time) and any new start times, then pushes the page. It runs every day the scrum runs, so the table is at most a day behind.
 
+In the changes check, the scrum master shows the proposed flow-table changes as a table drawn with box-drawing characters, one row per item that changes, with columns PBI, Title, Start, Finish and Add'l notes. The notes say what's changing and why. For example:
+
+```
+┌─────┬───────────────────────────────┬──────────────────────┬──────────────────────┬──────────────────────────────────┐
+│ PBI │ Title                         │ Start                │ Finish               │ Add'l notes                      │
+├─────┼───────────────────────────────┼──────────────────────┼──────────────────────┼──────────────────────────────────┤
+│ 246 │ Trailhead: a Guide writes     │ 2026-11-26 00:01 UTC │ 2026-11-28 01:53 UTC │ Adding the finish time, when the │
+│     │ their terms for a By Request  │                      │                      │ work was merged and closed       │
+│     │ Path                          │                      │                      │                                  │
+└─────┴───────────────────────────────┴──────────────────────┴──────────────────────┴──────────────────────────────────┘
+```
+
+Board changes are listed below the table. The table on [Flow-Metrics](Flow-Metrics) keeps its own format.
+
 **Upkeep:** the changes check also covers simple board fixes: a sprint item whose work is finished but isn't closed, an item added to the sprint but not marked correctly, or an item outside the sprint whose status is clearly wrong. Anything bigger (rewrites, labels, blocking links) goes on a list for backlog refinement, not into the scrum.
 
 **Facilitation:**
