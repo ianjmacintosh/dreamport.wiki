@@ -53,13 +53,16 @@ Skipped. Planning ran after the 1:30pm slot.
 
 Scheduled 1:00pm, held 1:26pm to 1:30pm, inside the 15-minute timebox.
 
-- **Flow table:** finish times added for #246 and #247 (2026-11-28 01:53 UTC). No start rows for #259 or #260, held until the retro settles when an item starts.
+- **Flow table:** finish times added for #246 and #247 (2026-11-28 01:53 UTC). After the scrum, Ian asked for start rows for #259 and #260 using the documented rule (Iteration set to PW16): both start 2026-12-01 20:45 UTC.
 - **Sprint goal:** on track, not at risk. The first prototype round (four variants, Tuesday night) didn't produce a design Ian likes. #259 needs more exploration than one round of AI-generated options.
 - **Work in progress:**
   - [#259](https://github.com/ianjmacintosh/dreamport/issues/259): Ian works on it all day until a design feels right.
   - [#257](https://github.com/ianjmacintosh/dreamport/issues/257) (outside the sprint): a break task between #259 sessions. PR #258 is open and green. Moved from In progress to In review.
 - **Next work:** none. #260 stays blocked until #259 is done.
-- **Decisions:** none.
+- **Decisions (after the scrum, confirmed by Ian):**
+  - In the changes check, flow-table changes are shown as a box-drawn table under 80 characters wide, with columns PBI, Title, Start, Finish and Add'l notes. Added to [Process Specifics](Process-Specifics#daily-scrum).
+  - In conversation, PBIs are named by short title with the number, not by number alone. Added to Process Specifics.
+  - Start times follow the documented rule until the retro decides otherwise.
 
 ## Daily Scrum, Thu Dec 3
 
@@ -78,4 +81,4 @@ Not held yet.
 Not held yet.
 
 **Flagged for this retro:**
-- **When an item starts:** Process Specifics starts the clock when an item's Iteration matches a started iteration (Ian's Nov 5 edit: "Ready is not a separate stage"). That gave #248 a start of Nov 26 though no work began. Proposal from planning: record two moments, **Committed** (joins an active sprint, useful for stakeholders) and **Started** (moves to In progress). Also: the Flow-Metrics link to `Process-Specifics#start-of-work` is broken.
+- **When an item starts:** Process Specifics starts the clock when an item's Iteration matches a started iteration (Ian's Nov 5 edit: "Ready is not a separate stage"). That gave #248 a start of Nov 26 though no work began. Proposal from planning: record two moments, **Committed** (joins an active sprint, useful for stakeholders) and **Started** (moves to In progress). Also: the Flow-Metrics link to `Process-Specifics#start-of-work` is broken. Options to weigh (Ian, Wed Dec 2): keep the current rule, switch to when an item is picked up and work begins, or record both. Worth reading up before the retro on what makes the most sense.
