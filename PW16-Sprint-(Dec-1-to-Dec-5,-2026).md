@@ -66,7 +66,16 @@ Scheduled 1:00pm, held 1:26pm to 1:30pm, inside the 15-minute timebox.
 
 ## Daily Scrum, Thu Dec 3
 
-Not held yet.
+Scheduled 1:00pm, held 1:10pm to 1:18pm, inside the 15-minute timebox.
+
+- **Flow table:** finish time added for [#259](https://github.com/ianjmacintosh/dreamport/issues/259) (2026-12-02 20:28 UTC, when PR #261 merged).
+- **Sprint goal:** on track, not at risk. Ian picked the Save Bar design, and an agent is building it in the background.
+- **Work in progress:**
+  - [#260](https://github.com/ianjmacintosh/dreamport/issues/260) (the Save Bar build): the agent finishes, Ian reviews the work, and a PR is expected tonight.
+  - [#257](https://github.com/ianjmacintosh/dreamport/issues/257) (outside the sprint): PR #258 is green, behind `main` with no conflicts. Ian merges it today.
+  - [#262](https://github.com/ianjmacintosh/dreamport/issues/262) (outside the sprint): already in PR #258 ("Closes #262"). Moved from In progress to In review.
+- **Next work:** none. #260 is the day's work.
+- **Decisions:** none.
 
 ## Daily Scrum, Fri Dec 4
 
