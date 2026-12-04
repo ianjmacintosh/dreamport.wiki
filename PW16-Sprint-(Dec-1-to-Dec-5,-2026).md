@@ -79,7 +79,15 @@ Scheduled 1:00pm, held 1:10pm to 1:18pm, inside the 15-minute timebox.
 
 ## Daily Scrum, Fri Dec 4
 
-Not held yet.
+Scheduled 1:00pm, held 1:10pm to 1:16pm, inside the 15-minute timebox.
+
+- **Flow table:** finish time added for [#260](https://github.com/ianjmacintosh/dreamport/issues/260) (2026-12-03 20:04 UTC, when PR #266 merged).
+- **Sprint goal:** met in the build. The Save Bar (#260) merged Thursday, so the goal's main work is done.
+- **Work in progress:**
+  - [#248](https://github.com/ianjmacintosh/dreamport/issues/248) (the Access setting): Ian finishes it today and opens a PR, expected to merge this afternoon. It comes first because it's the most urgent.
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244) (outside the sprint, choosing a payments provider): stays In progress. A provider turned Dreamport down Thursday. Without a provider that can do payouts, the business model may have to change.
+- **Next work:** once #248 merges, Ian spends the rest of the day thinking through the business model and preparing for the sprint review and retro.
+- **Decisions:** none. Open for refinement: whether the business model shifts, and writing the prep work for the review and retro into [Process Specifics](Process-Specifics).
 
 ## Review, Sat Dec 5
 
