@@ -19,6 +19,8 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Timeboxes:** each event ends at its scheduled length, even if its agenda isn't finished. At the halfway point, the scrum master says how much time is left and which steps remain, and nudges things along whenever the event is falling behind. If time runs out, the scrum master announces the close and asks when to cover the rest. Anything left over goes in the event's record as open.
 
+**Conflicts:** when scheduling an event would conflict with a team member's availability, the scrum master asks the team whether they should cancel or reschedule it.
+
 ## Daily scrum
 
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
