@@ -90,7 +90,7 @@ If the review was held late, the record says so.
 **Before:** the scrum master gathers last retro's one change, word for word, and the facts on whether it happened (the calendar, the event notes, the board). It also gathers the topics flagged for this retro during the sprint: the sprint page's Retro slot, and anything the review set aside.
 
 **Order:**
-1. **Last retro's change.** The scrum master reads the change and the facts. The team says whether it worked.
+1. **Last retro's change.** The scrum master reads the change and the facts, then asks: did it work, yes or no? The team commits to one answer. If the answer hedges ("mostly", "sort of", or a refinement in place of a verdict), the scrum master asks follow-up questions until the answer is clear: what problem the change was meant to fix, and whether that problem showed up this sprint. Caveats and refinements go in the record as notes beside the verdict.
 2. **What went well.**
 3. **What didn't go well.**
 4. **Flagged topics.** One at a time, each with a short outcome: a decision, a change for later, or nothing to do.
