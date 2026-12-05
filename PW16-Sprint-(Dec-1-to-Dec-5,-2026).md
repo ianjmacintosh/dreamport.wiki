@@ -94,7 +94,7 @@ Scheduled 1:00pm, held 1:10pm to 1:16pm, inside the 15-minute timebox.
 Not on the calendar (planning dropped the Saturday scrum), held 5:38pm to 5:44pm, inside the 15-minute timebox.
 
 - **Flow table:** finish time added for [#248](https://github.com/ianjmacintosh/dreamport/issues/248) (2026-12-04 23:39 UTC, when PR #270 merged).
-- **Sprint goal:** met. All three sprint items (#259, #260, #248) are Done.
+- **Sprint goal:** Achieved. All three sprint items (#259, #260, #248) are Done.
 - **Work in progress:**
   - [#244](https://github.com/ianjmacintosh/dreamport/issues/244) (outside the sprint, choosing a payments provider): stays In progress. Ian picks it up after the retro.
 - **Next work:** none. The rest of the day goes to preparing for the review and retro.
