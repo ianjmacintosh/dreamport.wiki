@@ -25,7 +25,7 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #259 | 2026-12-01 20:45 UTC | 2026-12-02 20:28 UTC | |
 | #260 | 2026-12-01 20:45 UTC | 2026-12-03 20:04 UTC | |
 
-Start is defined in [Process Specifics](Process-Specifics#start-of-work). Finish is the time the item's status became Done.
+Start is defined in [Process Specifics](Process-Specifics#flow-metrics). Finish is the time the item's status became Done.
 
 **Note 1 (PW11):** The iteration-set time isn't recorded, so the start is the first In progress event. The PW11 retro says these items were tagged on Oct 30, so their true start is probably Oct 30, not Oct 29.
 
@@ -47,4 +47,4 @@ An item that has its status marked as done
 
 ~~An item that has its iteration marked as the current iteration and is marked as "In Progress" status is in progress~~
 
-Superseded: see [Process Specifics](Process-Specifics#start-of-work).
+Superseded: see [Process Specifics](Process-Specifics#flow-metrics).

@@ -119,13 +119,30 @@ Scheduled 7:00pm, held 7:02pm to 7:18pm, inside the 30-minute timebox. Not recor
 
 ## Retro, Sat Dec 5
 
-Not held yet.
+Scheduled 7:30pm, held 7:18pm to 7:37pm, inside the 30-minute timebox planning set for this sprint.
 
-**Flagged for this retro:**
-- **When an item starts:** Process Specifics starts the clock when an item's Iteration matches a started iteration (Ian's Nov 5 edit: "Ready is not a separate stage"). That gave #248 a start of Nov 26 though no work began. Proposal from planning: record two moments, **Committed** (joins an active sprint, useful for stakeholders) and **Started** (moves to In progress). Also: the Flow-Metrics link to `Process-Specifics#start-of-work` is broken. Options to weigh (Ian, Wed Dec 2): keep the current rule, switch to when an item is picked up and work begins, or record both. Worth reading up before the retro on what makes the most sense.
+**Last retro's change:** planning checks capacity before committing. **Worked.** The problem it targeted, committing to more than the week allowed so that stretch items never started, didn't happen: the goal was done Thursday and the stretch item (#248) Friday. Note: planning dropped the Saturday daily scrum for a family obligation without saying it departed from Process Specifics. From now on, when an event conflicts with the calendar, the scrum master asks Ian whether to cancel or reschedule it.
+
+**What went well:**
+- The goal was the right size.
+- The events mostly happened, and Ian likes having Claude manage the calendar invitations.
+- Payments: Ian thought of an alternative business model. Guides bring their own payment processor and Dreamport keys off it, instead of taking a cut of each sale and charging for withdrawals. It needs more exploration, but Dreamport isn't locked into the marketplace model, which may not be possible anyway.
+
+**What didn't go well:**
+- The goal wasn't clearly defined. Usability goals are hard to define, and Ian wants to get better at it (Jared Spool may have thoughts).
+- Ian was late to some events.
+- The app still feels clunky. The header and footer work felt like a big step up a few weeks ago, but now it feels rinky-dink again. Higher standards and a deliberate focus on features over polish explain some of it, but working on something that doesn't feel real is upsetting.
+- Another payment provider declined Dreamport. It was quick, so no overcommitment, but few marketplace payment providers are left.
+
+**Flagged topics:**
+- **When an item starts:** keep the current rule (Committed, via the "Iteration set:" comment). GitHub logs every Status change with a timestamp (checked on #248: In progress at 2026-12-03 20:06 UTC), so a Started column can be added later with full history, as long as items move to In progress when work begins, which AGENTS.md requires. The broken `Process-Specifics#start-of-work` link on Flow-Metrics now points to `#flow-metrics`.
   - **Reading (done Wed Dec 2):**
     - **The guides leave it to the team.** The [Kanban Guide](https://kanbanguides.org/english/) defines cycle time as "the elapsed time between when a work item started and when a work item finished", where the team's Definition of Workflow sets "started". The guide says a workflow "may have more than one started or finished point", and [Scrum.org](https://www.scrum.org/resources/blog/what-cycle-time) says the same. No rule is wrong in itself, as long as the team writes its rule down.
     - **The common names:** practitioners usually call time from commitment to Done *lead time* and time from work starting (In progress) to Done *cycle time*. The gap between the two is time spent waiting in the queue ([Nave](https://getnave.com/blog/lead-time-vs-cycle-time-in-kanban/), [Kanban University](https://kanban.university/category/foundations)). Our current rule measures from commitment (joining a started sprint), so by these names it's lead time. The wiki doesn't name the metric either way yet.
     - **What each option tells us:** the current rule (Committed) shows how long a sprint commitment takes to deliver, which is what stakeholders care about, but carry-overs like the Access setting (#248) inflate it. Picked up (Started) shows how long the work itself takes. Both shows each of those plus how long work waits after it's committed.
     - **Cost:** a status change to In progress shows up in the issue timeline (PW12 used the Ready move that way), so Started can be read from GitHub. Committed still needs the "Iteration set" comment. Recording both adds a column, not a manual step.
+- **Daily scrum format:** the "at risk?" critique was fixed in today's Process Specifics edits. Ian writes scrumbutt skills for the review and retro right after this retro.
+- **Review and retro prep in Process Specifics:** the "Before" paragraphs are enough for now. Nothing to do.
+- **Retro step 1 (raised during the retro):** Process Specifics now asks for a yes-or-no verdict on last retro's change, with follow-up questions until the answer is clear.
 
+**One change for PW17:** try one new AI workflow technique from what Ian has saved, and use it every day for the whole sprint. Candidates: poteto's piece on outgrowing several terminal sessions, or Dex Horthy's ["12 Rules for a Software Factory That Doesn't Ship Slop"](https://www.youtube.com/watch?v=-NFMsM2y0Vk). Planning reserves the time.
