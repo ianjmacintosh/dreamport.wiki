@@ -11,7 +11,7 @@ Template:
 ```
 ## YYYY-MM-DD (Day), PWnn, HH:MM BRT
 - **Flow table:** what the update changed (rows added, times set), or "no change".
-- **Sprint goal:** on track, at risk, or off track, and why in one line.
+- **Sprint goal:** met, on track, at risk, or off track, and why in one line.
 - **Work in progress:** each item and what happens to it today.
 - **Decisions:** anything confirmed by Ian. Mark anything not yet confirmed as open.
 ```
