@@ -102,7 +102,20 @@ Not on the calendar (planning dropped the Saturday scrum), held 5:38pm to 5:44pm
 
 ## Review, Sat Dec 5
 
-Not held yet.
+Scheduled 7:00pm, held 7:02pm to 7:18pm, inside the 30-minute timebox. Not recorded.
+
+- **Goal result:** met, live on production. It gives Guides a Path editor they don't have to fight, bringing Dreamport closer to sellable. There are still more wins to be had in the editor.
+- **Release notes:** [v0.9.0: Trailblazer 1.0](https://github.com/ianjmacintosh/dreamport/releases/tag/v0.9.0).
+- **Walkthrough findings:**
+  - A tab left open kept the old bundle until a manual refresh. Filed as [#271](https://github.com/ianjmacintosh/dreamport/issues/271).
+  - Opening the editor from the Pathfinder is slow. Folded into [#255](https://github.com/ianjmacintosh/dreamport/issues/255).
+  - "See all versions" takes several seconds, which feels broken. Folded into [#255](https://github.com/ianjmacintosh/dreamport/issues/255).
+  - Access is hidden behind "Edit Settings" and belongs on the main edit screen, next to "Latest version" and the Shareable URL. Folded into [#249](https://github.com/ianjmacintosh/dreamport/issues/249).
+  - Open question: should a Path have only one published version? Folded into [#249](https://github.com/ianjmacintosh/dreamport/issues/249).
+  - The Shareable URL is the first thing that grabs the eye. Folded into [#249](https://github.com/ianjmacintosh/dreamport/issues/249).
+  - "Manage Milestones" sounds like where you rename a Milestone, but that's "Edit Milestone". Folded into [#249](https://github.com/ianjmacintosh/dreamport/issues/249).
+  - Good: the Trailhead shows the version number. Dropped.
+- **Direction:** payments next, including deciding the payment model ([#244](https://github.com/ianjmacintosh/dreamport/issues/244)). Ian also wants to commit to the navigation speed fix ([#255](https://github.com/ianjmacintosh/dreamport/issues/255)) next sprint, expecting an agent to handle it quickly. Also open for planning: editor usability ([#249](https://github.com/ianjmacintosh/dreamport/issues/249), [#268](https://github.com/ianjmacintosh/dreamport/issues/268)), Pathfinder clarity ([#269](https://github.com/ianjmacintosh/dreamport/issues/269)), and the unused-columns cleanup ([#267](https://github.com/ianjmacintosh/dreamport/issues/267)). PW17 is short: Ian travels Tue Dec 8 to Thu Dec 10 and is mostly away Sat Dec 12.
 
 ## Retro, Sat Dec 5
 
