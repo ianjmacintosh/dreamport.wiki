@@ -89,6 +89,17 @@ Scheduled 1:00pm, held 1:10pm to 1:16pm, inside the 15-minute timebox.
 - **Next work:** once #248 merges, Ian spends the rest of the day thinking through the business model and preparing for the sprint review and retro.
 - **Decisions:** none. Open for refinement: whether the business model shifts, and writing the prep work for the review and retro into [Process Specifics](Process-Specifics).
 
+## Daily Scrum, Sat Dec 5
+
+Not on the calendar (planning dropped the Saturday scrum), held 5:38pm to 5:44pm, inside the 15-minute timebox.
+
+- **Flow table:** finish time added for [#248](https://github.com/ianjmacintosh/dreamport/issues/248) (2026-12-04 23:39 UTC, when PR #270 merged).
+- **Sprint goal:** met. All three sprint items (#259, #260, #248) are Done.
+- **Work in progress:**
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244) (outside the sprint, choosing a payments provider): stays In progress. Ian picks it up after the retro.
+- **Next work:** none. The rest of the day goes to preparing for the review and retro.
+- **Decisions:** none. Open: Ian's critiques of the daily scrum format, discussed right after the scrum. The first: asking whether the goal is at risk is pointless once it's clearly met.
+
 ## Review, Sat Dec 5
 
 Not held yet.
