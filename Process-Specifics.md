@@ -21,6 +21,8 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Conflicts:** when scheduling an event would conflict with a team member's availability, the scrum master asks the team whether they should cancel or reschedule it.
 
+**Close announcements:** each event's close announcement goes on its own line, in bold, with the time, before anything else in the message. For example: **Sprint retro is over, 7:37pm.**
+
 ## Daily scrum
 
 **Ownership:** Developers own the daily scrum. If the developers want someone to run part of it (moderate it, ask questions, facilitate, whatever), they can ask, but the developers always own the meeting.
