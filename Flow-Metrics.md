@@ -6,7 +6,7 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 
 ## Start and finish
 
-| PBI Number | Start Date | Finish Date | Add'l notes |
+| PBI Number | Start Time | Finish Time | Add'l notes |
 |---|---|---|---|
 | #213 | 2026-10-29 20:01 UTC | 2026-10-30 20:22 UTC | Parent item. See note 3. See note 1 |
 | #214 | 2026-10-29 20:01 UTC | 2026-10-30 16:36 UTC | See note 1 |
@@ -38,9 +38,9 @@ Start is defined in [Process Specifics](Process-Specifics#flow-metrics). Finish 
 
 **Note 3 (parent items):** #213 and #229 are goals, not PBIs. They're included so the goal's timing is visible. Their times aren't the sum of their children's.
 
-## Definition of Done
+## Finish Time
 
-An item that has its status marked as done
+The time an item's status became Done
 
 ### Research Questions
 
