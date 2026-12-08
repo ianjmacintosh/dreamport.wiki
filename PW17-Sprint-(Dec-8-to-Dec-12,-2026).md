@@ -63,7 +63,8 @@ Scheduled 1:45pm, held 2:30pm to 2:37pm BRT, inside the 15-minute timebox.
   - [#255](https://github.com/ianjmacintosh/dreamport/issues/255), navigation speed: an agent starts on it today.
 - **Decisions:**
   - The first version of the agent connection supports only Claude.
-  - The agent doing an item's work moves it to In progress, not the scrum master. #273 and #244 moved from In progress back to Backlog, so all five sprint items are in Backlog.
+  - The agent doing an item's work moves it to In progress, not the scrum master. #273 moved from In progress back to Backlog.
+  - #244 stays In progress, since its work has already started. It was moved to Backlog in the changes check and moved back after the close.
 
 ## Daily Scrum, Wed Dec 9
 
