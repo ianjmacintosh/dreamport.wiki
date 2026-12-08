@@ -1,0 +1,67 @@
+# Sprint Goal
+
+Users can connect their agent to Dreamport so their agent can guide them through the path
+
+# Scheduled Events
+
+## Tue, Dec 8
+
+* 1:15pm: [Planning](https://calendar.google.com/calendar/event?eid=aGwzZm8xMGhvbzNyamRpZjFobXZjNWwyamsgaWFuam1hY2ludG9zaEBt) ([notes](#planning-tue-dec-8))
+* 1:45pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=ZHYzM2tiZmNjb21nN2gzNjc2MHNjbWZpZnMgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-tue-dec-8))
+
+## Wed, Dec 9
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=dDI5cWtobjdtYjJpMWNxMWdxZW11MjVoYzAgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-wed-dec-9))
+
+## Thu, Dec 10
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=cDlrdnUzcm1pcXNmbm4ybzU0aXFhMzU1dmMgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-thu-dec-10))
+
+## Fri, Dec 11
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=bHFtZGhyMGk3aDhqdGxzMWlyZXZrODg1ZGcgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-fri-dec-11))
+
+## Sat, Dec 12
+
+* 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Y2NuYTI1MnUyajl0bjllZGQzYWRjY204OGsgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-sat-dec-12))
+* 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NnVtanA2Y3B0MW91aGEycHU2ZmZhcGEzZTggaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-dec-12))
+* 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=M21vcXBsNTBiOW83dDlyZzNoOTN2MmhiM3MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-dec-12))
+
+# Event Notes
+
+Daily scrum entries follow the format on [Daily Scrum Notes](Daily-Scrum-Notes), and are added after each scrum.
+
+## Planning, Tue Dec 8
+
+Scheduled 2:00pm, held 1:15pm to 1:39pm, inside the 30-minute timebox. Run with the scrumbutt planning skill.
+
+- **Capacity:** the full sprint, Tuesday to Saturday. The trip planned for Dec 8 to Dec 10 is off.
+- **Goal:** Users can connect their agent to Dreamport so their agent can guide them through the path. Checked at the review with Claude Code, on production.
+- **PBIs:**
+  - [#273](https://github.com/ianjmacintosh/dreamport/issues/273): spike on how an agent connects: where the MCP server runs, and how a User signs in from Claude Code. Ends with a decision. First, starting today.
+  - [#274](https://github.com/ianjmacintosh/dreamport/issues/274): the agent reads the User's Products, Ideas, Journeys and the Paths they hold. Blocked by #273.
+  - [#275](https://github.com/ianjmacintosh/dreamport/issues/275): the agent updates the User's progress and Ideas, and the dashboard shows the changes. Blocked by #273.
+  - [#255](https://github.com/ianjmacintosh/dreamport/issues/255): navigation speed. Stretch, first. Expected to be a quick fix for an agent.
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244): research payment providers for the new model. Stretch, second.
+- **Notes:**
+  - Payments was the first pick for the goal, worded as "Dreamport allows guides to connect a payment system to their path, automatically unlocking access for paying users". It moved out because no provider is picked yet. In the new model, each Guide sells on their own payment account and Dreamport only checks whether a User bought the Path. The goal is saved on #244 for a later sprint. Lemon Squeezy is likely out, since Stripe owns it.
+  - A Journey only makes sense alongside its Product, so the agent needs the User's Products and their Ideas too.
+  - #273, #274 and #275 are sub-issues of [#272](https://github.com/ianjmacintosh/dreamport/issues/272), which holds the goal and stays out of the sprint.
+  - Iteration set to PW17 on #244, #255, #273, #274 and #275 at 2026-12-08 16:38 UTC. Start rows added to [Flow-Metrics](Flow-Metrics).
+  - **Retro change:** "Learn how to advance past babysitting 5 agents", starting with poteto's guidance, on the calendar right after each daily scrum: an hour on Wednesday, 15 minutes Thursday to Saturday.
+  - **Follow-up for scrumbutt:** the skills should push the human to write the words. The agent gives a list of short points to cover, and the human writes the goal (and similar wording) themselves.
+  - Also considered for the goal: richer things a Milestone can hold, and a design-system pass on the UI that feels clunky.
+
+## Daily Scrum, Tue Dec 8
+
+## Daily Scrum, Wed Dec 9
+
+## Daily Scrum, Thu Dec 10
+
+## Daily Scrum, Fri Dec 11
+
+## Daily Scrum, Sat Dec 12
+
+## Review, Sat Dec 12
+
+## Retro, Sat Dec 12
