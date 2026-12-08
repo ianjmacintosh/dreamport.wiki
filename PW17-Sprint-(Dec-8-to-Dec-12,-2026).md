@@ -53,6 +53,18 @@ Scheduled 2:00pm, held 1:15pm to 1:39pm, inside the 30-minute timebox. Run with 
 
 ## Daily Scrum, Tue Dec 8
 
+Scheduled 1:45pm, held 2:30pm to 2:37pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** no change. Start rows for all five sprint items were added at planning, and nothing has finished.
+- **Sprint goal:** On Schedule. Planning ended under an hour before the scrum, and five working days remain.
+- **Work in progress:**
+  - [#273](https://github.com/ianjmacintosh/dreamport/issues/273), the agent connection spike: Ian defines what the agent connection covers (MCP or otherwise), then an agent takes the spike on its own.
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244), payment provider research: Ian makes a short list of providers to vet. An earlier draft, `docs/research-guide-payment-links.md` (Dec 4, uncommitted), already covers Guides selling on their own storefront.
+  - [#255](https://github.com/ianjmacintosh/dreamport/issues/255), navigation speed: an agent starts on it today.
+- **Decisions:**
+  - The first version of the agent connection supports only Claude.
+  - The agent doing an item's work moves it to In progress, not the scrum master. #273 and #244 moved from In progress back to Backlog, so all five sprint items are in Backlog.
+
 ## Daily Scrum, Wed Dec 9
 
 ## Daily Scrum, Thu Dec 10
