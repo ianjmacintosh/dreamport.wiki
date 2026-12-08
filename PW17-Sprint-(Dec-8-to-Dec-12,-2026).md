@@ -49,7 +49,6 @@ Scheduled 2:00pm, held 1:15pm to 1:39pm, inside the 30-minute timebox. Run with 
   - #273, #274 and #275 are sub-issues of [#272](https://github.com/ianjmacintosh/dreamport/issues/272), which holds the goal and stays out of the sprint.
   - Iteration set to PW17 on #244, #255, #273, #274 and #275 at 2026-12-08 16:38 UTC. Start rows added to [Flow-Metrics](Flow-Metrics).
   - **Retro change:** "Learn how to advance past babysitting 5 agents", starting with poteto's guidance, on the calendar right after each daily scrum: an hour on Wednesday, 15 minutes Thursday to Saturday.
-  - **Follow-up for scrumbutt:** the skills should push the human to write the words. The agent gives a list of short points to cover, and the human writes the goal (and similar wording) themselves.
   - Also considered for the goal: richer things a Milestone can hold, and a design-system pass on the UI that feels clunky.
 
 ## Daily Scrum, Tue Dec 8
