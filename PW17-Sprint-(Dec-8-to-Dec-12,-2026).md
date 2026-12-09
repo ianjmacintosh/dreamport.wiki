@@ -68,6 +68,19 @@ Scheduled 1:45pm, held 2:30pm to 2:37pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Wed Dec 9
 
+Scheduled 1:00pm, held 1:07pm to 1:20pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** #273's finish set to 2026-12-08 19:55 UTC. Rows added for [#278](https://github.com/ianjmacintosh/dreamport/issues/278) and [#279](https://github.com/ianjmacintosh/dreamport/issues/279), each starting 2026-12-08 23:33 UTC, per their Iteration comments.
+- **Sprint goal:** On Schedule. The agent connection spike is done. For the goal to show at Saturday's review on production, #278, #274 and #279 must land and deploy first, and #275 if guiding includes updating progress, since agents stay off in production until disconnecting ships.
+- **Work in progress:**
+  - [#278](https://github.com/ianjmacintosh/dreamport/issues/278), connecting Claude Code to Dreamport: a little over halfway. Ian approves the consent-screen design, the agent builds the rest, and it merges today.
+  - [#255](https://github.com/ianjmacintosh/dreamport/issues/255), navigation speed: PR [#282](https://github.com/ianjmacintosh/dreamport/pull/282) is open with checks passing. Ian reviews it while the agent builds #278.
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244), payment provider research: bottom of the list, no plan for today.
+- **Next work:** nothing new starts. #274, #275 and #279 are all blocked by #278.
+- **Decisions:**
+  - Today's aim is getting #278 merged so its dependents can start.
+  - Rough timeline: #278 merged today; #274 and #275 in parallel, plus #279's prototype and pick, Thursday; #274 and #275 merged and #279's PR open by Friday; #279 merged, production migration and deploy by about 2:00pm Saturday, then a try on production before the 5:00pm review.
+
 ## Daily Scrum, Thu Dec 10
 
 ## Daily Scrum, Fri Dec 11
