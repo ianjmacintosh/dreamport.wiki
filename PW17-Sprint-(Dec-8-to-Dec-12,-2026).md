@@ -80,6 +80,7 @@ Scheduled 1:00pm, held 1:07pm to 1:20pm BRT, inside the 15-minute timebox.
 - **Decisions:**
   - Today's aim is getting #278 merged so its dependents can start.
   - Rough timeline: #278 merged today; #274 and #275 in parallel, plus #279's prototype and pick, Thursday; #274 and #275 merged and #279's PR open by Friday; #279 merged, production migration and deploy by about 2:00pm Saturday, then a try on production before the 5:00pm review.
+  - After the close, Ian wrote the team's Definition of Done, now on [Process Specifics](Process-Specifics#definition-of-done).
 
 ## Daily Scrum, Thu Dec 10
 

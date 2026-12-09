@@ -105,6 +105,16 @@ If the review was held late, the record says so.
 
 **Record:** after the retro, the scrum master writes the record in the Retro slot of the sprint page's "Event Notes": last retro's change and whether it worked, what went well, what didn't, each flagged topic and its outcome, and the one change. Process changes the team agreed go into this page, after the product owner confirms the wording.
 
+# Definition of Done
+
+* Merged to dreamport's `main` branch (if applicable)
+* Cloudflare production environment successfully builds and deploys the new changes
+* Server configuration (environment variables, server dependencies, etc) updated on Cloudflare (if applicable)
+* Automated tests pass (GitHub Actions)
+* Associated PBI status marked as "Done"
+* "Iteration set" stored as a comment for flow metrics
+* No manual testing requirement yet; problems found in production are reported and escalated appropriately
+
 # Flow metrics
 
 Table and dates: [Flow-Metrics](Flow-Metrics).
