@@ -112,6 +112,7 @@ If the review was held late, the record says so.
 * Server configuration (environment variables, server dependencies, etc) updated on Cloudflare (if applicable)
 * Automated tests pass (GitHub Actions)
 * Associated PBI status marked as "Done"
+  * GitHub can automatically close issues associated with merged pull requests. The "Done" status in GitHub doesn't mean anyone has checked that issue against the Definition of Done; there may still be work to do on it!
 * "Iteration set" stored as a comment for flow metrics
 * No manual testing requirement yet; problems found in production are reported and escalated appropriately
 
