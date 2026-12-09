@@ -26,9 +26,11 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #260 | 2026-12-01 20:45 UTC | 2026-12-03 20:04 UTC | |
 | #244 | 2026-12-08 16:38 UTC | | |
 | #255 | 2026-12-08 16:38 UTC | | |
-| #273 | 2026-12-08 16:38 UTC | | |
+| #273 | 2026-12-08 16:38 UTC | 2026-12-08 19:55 UTC | |
 | #274 | 2026-12-08 16:38 UTC | | |
 | #275 | 2026-12-08 16:38 UTC | | |
+| #278 | 2026-12-08 23:33 UTC | | Added to PW17 after planning |
+| #279 | 2026-12-08 23:33 UTC | | Added to PW17 after planning |
 
 Start is defined in [Process Specifics](Process-Specifics#flow-metrics). Finish is the time the item's status became Done.
 
