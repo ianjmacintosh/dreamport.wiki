@@ -32,7 +32,7 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 2. **Work in progress.** Review each item in progress, one at a time, and agree what will happen to it today.
 3. **Next work.** If a developer has availability, the team decides together what to start next.
 4. **Changes check.** One quick question listing the changes the scrum master is about to make to the flow table and the board, for example: "I'll add #246's finish time and move #247 to In review. OK to make these, or do you want to change anything first?" The developers approve or adjust the list, then the scrum master makes the changes. See "Daily table update" and "Upkeep".
-5. **Close.** Once the plan is set, the scrum master announces "Daily scrum is over" with the time.
+5. **Close.** Once the plan is set, the scrum master announces "Daily Scrum is over" with the time.
 
 **Tracking:** the team records each item's issue number, start time, and finish time in [Flow-Metrics](Flow-Metrics).
 
