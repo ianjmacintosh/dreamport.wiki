@@ -21,7 +21,7 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Conflicts:** when scheduling an event would conflict with a team member's availability, the scrum master asks the team whether they should cancel or reschedule it.
 
-**Close announcements:** each event's close announcement goes on its own line, in bold, with the time, before anything else in the message. For example: **Sprint retro is over, 7:37pm.**
+**Close announcements:** each event's close announcement goes on its own line, in bold, with the time, before anything else in the message. For example: **Sprint Retrospective is over, 7:37pm.**
 
 ## Daily scrum
 
@@ -75,7 +75,7 @@ Board changes are listed below the table. The table on [Flow-Metrics](Flow-Metri
 4. **Goal result.** Based on the walkthrough, the product owner calls it: met, partly met, or not met.
 5. **Findings.** The scrum master reads the rough edges back. The product owner sorts each one: file it (the scrum master files it with `needs-triage`), fold it into an existing issue, or drop it.
 6. **Direction.** The product owner says where the product goes next, and the scrum master lists what's open for planning. An unfinished item comes up only if it matters to the direction. This feeds planning; it doesn't set the next goal.
-7. **Close.** The scrum master announces "Sprint review is over" with the time.
+7. **Close.** The scrum master announces "Sprint Review is over" with the time.
 
 **Not in the review:** flow table and board updates (the daily scrum does those) and a walk through unfinished items (the retro can take that).
 
@@ -99,7 +99,7 @@ If the review was held late, the record says so.
 3. **What didn't go well.**
 4. **Flagged topics.** One at a time, each with a short outcome: a decision, a change for later, or nothing to do.
 5. **One change.** The team picks exactly one change for the next sprint.
-6. **Close.** The scrum master announces "Sprint retro is over" with the time.
+6. **Close.** The scrum master announces "Sprint Retrospective is over" with the time.
 
 **Facilitation:** same as the daily scrum. Lead with the question, and check the clock before announcing any time. One question at a time, in plain words; agenda headings aren't questions.
 
