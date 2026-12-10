@@ -84,6 +84,20 @@ Scheduled 1:00pm, held 1:07pm to 1:20pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Thu Dec 10
 
+Scheduled 1:00pm, held 1:01pm to 1:11pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** finish times set for [#278](https://github.com/ianjmacintosh/dreamport/issues/278) (2026-12-09 22:12 UTC) and [#255](https://github.com/ianjmacintosh/dreamport/issues/255) (2026-12-10 01:41 UTC). Both meet the Definition of Done; `verify:production` confirmed production is fully migrated after #278's migrations 0034 and 0035.
+- **Sprint goal:** On Schedule, not yet met. #278 landed early. No scope-down.
+- **Work in progress:**
+  - [#279](https://github.com/ianjmacintosh/dreamport/issues/279), managing sessions and connecting/disconnecting agents: prototype, pick and build today.
+  - [#274](https://github.com/ianjmacintosh/dreamport/issues/274), the agent reads the User's data: starts after #279's build, not alongside it, to avoid yesterday's memory trouble on the machine.
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244), payment provider research: waits, nothing today.
+- **Next work:** nothing else starts; today is full.
+- **Decisions:**
+  - Filed [#284](https://github.com/ianjmacintosh/dreamport/issues/284), `migrate:status:<env>` scripts for checking pending migrations, with a new `infra` label.
+  - `verify:production` reported one failure: the subdomain/preview check couldn't read the Cloudflare API, likely the token's scope. Held for refinement.
+  - Ian is considering adding the `verify:production` health check to the Definition of Done, possibly run by CI after the production build. Held for refinement.
+
 ## Daily Scrum, Fri Dec 11
 
 ## Daily Scrum, Sat Dec 12
