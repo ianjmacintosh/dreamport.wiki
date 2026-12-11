@@ -100,6 +100,15 @@ Scheduled 1:00pm, held 1:01pm to 1:11pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Fri Dec 11
 
+Scheduled 1:00pm, held 12:57pm to 1:01pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** finish times set for [#279](https://github.com/ianjmacintosh/dreamport/issues/279) (2026-12-10 18:31 UTC), [#274](https://github.com/ianjmacintosh/dreamport/issues/274) (2026-12-10 18:54 UTC) and [#275](https://github.com/ianjmacintosh/dreamport/issues/275) (2026-12-11 15:36 UTC). All three meet the Definition of Done: merged, production build passed, CI passed, no migrations, and agents are on in production.
+- **Sprint goal:** Achieved on what has shipped. Every item the goal needed is merged and deployed to production. The team confirms it with Claude Code on production at Saturday's review.
+- **Work in progress:**
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244), payment provider research: Ian starts a short list by hand, building on the untracked drafts `docs/research-guide-payment-links.md` and `docs/research-stripe-connect.md`, and hands part of the research to an agent.
+- **Next work:** nothing else starts. Ian spends the 15 minutes on the calendar after the scrum on the retro change, learning how to advance past babysitting 5 agents.
+- **Decisions:** no board changes. #244 stays In progress.
+
 ## Daily Scrum, Sat Dec 12
 
 ## Review, Sat Dec 12
