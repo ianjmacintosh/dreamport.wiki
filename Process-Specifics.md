@@ -30,9 +30,8 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 **Order:**
 1. **Sprint goal.** Read the sprint goal back to the team, word for word, and remind the team when the sprint closes along with how many days (or hours, if we're on the last day). If the goal has already been achieved based on what the sprint has delivered, say so, and guide the discussion to what else the team can do. If the goal has not yet been achieved, consider if there's a shortage of time and if appropriate, ask the developers to decide if the remaining work (likely defined as PBI's) could be scoped down to meet the goal on schedule.
 2. **Work in progress.** Review each item in progress, one at a time, and agree what will happen to it today.
-3. **Next work.** If a developer has availability, the team decides together what to start next.
-4. **Changes check.** One quick question listing the changes the scrum master is about to make to the flow table and the board, for example: "I'll add #246's finish time and move #247 to In review. OK to make these, or do you want to change anything first?" The developers approve or adjust the list, then the scrum master makes the changes. See "Daily table update" and "Upkeep".
-5. **Close.** Once the plan is set, the scrum master announces "Daily Scrum is over" with the time.
+3. **Changes check.** One quick question listing the changes the scrum master is about to make to the flow table and the board, for example: "I'll add #246's finish time and move #247 to In review. OK to make these, or do you want to change anything first?" The developers approve or adjust the list, then the scrum master makes the changes. See "Daily table update" and "Upkeep".
+4. **Close.** Once the plan is set, the scrum master announces "Daily Scrum is over" with the time, then shows today's plan as a table: who takes the next action, the item (if it's a Sprint Backlog Item, list its short title and issue number), and the action they take today. Today only: work planned for later days stays out.
 
 **Tracking:** the team records each item's issue number, start time, and finish time in [Flow-Metrics](Flow-Metrics).
 
