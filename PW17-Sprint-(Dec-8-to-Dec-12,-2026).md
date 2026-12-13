@@ -129,3 +129,7 @@ Scheduled 1:00pm, held 9:06pm to 9:10pm BRT, inside the 15-minute timebox.
 ## Review, Sat Dec 12
 
 ## Retro, Sat Dec 12
+
+**Flagged for this retro:**
+
+- Saturdays are a little tricky for the review, the retro and everything else. PW17's review and retro, scheduled for Sat, Dec 12, moved to Tue, Dec 15.
