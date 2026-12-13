@@ -24,8 +24,13 @@ Users can connect their agent to Dreamport so their agent can guide them through
 ## Sat, Dec 12
 
 * 1:00pm: [Daily Scrum](https://calendar.google.com/calendar/event?eid=Y2NuYTI1MnUyajl0bjllZGQzYWRjY204OGsgaWFuam1hY2ludG9zaEBt) ([notes](#daily-scrum-sat-dec-12))
-* 5:00pm: [Review](https://calendar.google.com/calendar/event?eid=NnVtanA2Y3B0MW91aGEycHU2ZmZhcGEzZTggaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-dec-12))
-* 5:30pm: [Retro](https://calendar.google.com/calendar/event?eid=M21vcXBsNTBiOW83dDlyZzNoOTN2MmhiM3MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-dec-12))
+
+## Tue, Dec 15
+
+The review and retro moved here from Sat, Dec 12. Ian may hold them on Sun, Dec 13 instead.
+
+* 1:00pm: [Review](https://calendar.google.com/calendar/event?eid=NnVtanA2Y3B0MW91aGEycHU2ZmZhcGEzZTggaWFuam1hY2ludG9zaEBt) ([notes](#review-sat-dec-12))
+* 1:30pm: [Retro](https://calendar.google.com/calendar/event?eid=M21vcXBsNTBiOW83dDlyZzNoOTN2MmhiM3MgaWFuam1hY2ludG9zaEBt) ([notes](#retro-sat-dec-12))
 
 # Event Notes
 
