@@ -111,6 +111,16 @@ Scheduled 1:00pm, held 12:57pm to 1:01pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Sat Dec 12
 
+Scheduled 1:00pm, held 9:06pm to 9:10pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** no change. Nothing has finished since Friday's update.
+- **Sprint goal:** Achieved. Every item the goal needed is merged and deployed to production. The Sprint Review hasn't confirmed it on production yet.
+- **Work in progress:**
+  - [#244](https://github.com/ianjmacintosh/dreamport/issues/244), payment provider research: nothing today. ADR 0021 is committed on the local branch `244-guide-payment-provider`, not pushed and with no PR.
+- **Decisions:**
+  - No board changes. #244 stays In progress.
+  - Open: whether there's time tonight for the Sprint Review and Sprint Retrospective (scheduled 5:00pm and 5:30pm, not yet held).
+
 ## Review, Sat Dec 12
 
 ## Retro, Sat Dec 12
