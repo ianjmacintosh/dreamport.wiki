@@ -21,6 +21,8 @@ Sprints run Tuesday to Saturday. Sunday and Monday are off.
 
 **Conflicts:** when scheduling an event would conflict with a team member's availability, the scrum master asks the team whether they should cancel or reschedule it.
 
+**Weekend events:** If an event falls on a weekend, even if this project works Tue-Sat, there should be a double check for any weekend plans that might conflict with weekend scrum events.
+
 **Close announcements:** each event's close announcement goes on its own line, in bold, with the time, before anything else in the message. For example: **Sprint Retrospective is over, 7:37pm.**
 
 ## Daily scrum
@@ -126,6 +128,7 @@ Table and dates: [Flow-Metrics](Flow-Metrics).
   - If the iteration field is set to a started or past iteration, the start time is when the iteration field gets set
 
 - **Finish time:** the timestamp when the item's status became Done.
+- **SLE:** 90% of items are solved in 3 days or less. Set at the PW17 retro (Dec 15, 2026) from 18 finished items.
 - **Format:** timestamps in UTC, to the minute, written as `2026-11-05 01:22 UTC`. Work with AI moves in minutes and hours, so dates alone hide too much.
 - **Gap:** GitHub doesn't record when a project custom field such as Iteration is set. The issue timeline and the item's `updatedAt` don't help. Until it's recorded going forward, use the nearest recorded event. Anyone may say in the table that a time is reconstructed or estimated, based on the evidence.
 

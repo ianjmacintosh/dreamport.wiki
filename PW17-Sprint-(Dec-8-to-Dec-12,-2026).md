@@ -150,6 +150,26 @@ Held late: scheduled Sat, Dec 12, 5:00pm, held Tue, Dec 15, 1:01pm to 1:30pm BRT
 
 ## Retro, Sat Dec 12
 
-**Flagged for this retro:**
+Held late: scheduled Sat, Dec 12, 5:30pm, held Tue, Dec 15, 1:36pm to 2:01pm BRT, inside the 60-minute timebox.
 
-- Saturdays are a little tricky for the review, the retro and everything else. PW17's review and retro, scheduled for Sat, Dec 12, moved to Tue, Dec 15.
+**Last retro's change:** "try one new AI workflow technique from what Ian has saved, and use it every day for the whole sprint. Candidates: poteto's piece on outgrowing several terminal sessions, or Dex Horthy's "12 Rules for a Software Factory That Doesn't Ship Slop". Planning reserves the time." **Didn't work.** Planning put time on the calendar after each daily scrum, but Ian did nothing on improving his AI workflow this sprint.
+
+**What went well:**
+- The MCP server is up and running, so Claude Code can now drive Ian's Dreamport Journeys.
+- The Scrumbag skills are working: Ian runs Scrum without spending much time facilitating, the agent asks thoughtful questions, and improvements go back to the Scrumbag dev agent as he spots them.
+- The events happen more predictably, and they give real value, not only happening.
+- The flow table is becoming a decent dataset to base an SLE on.
+
+**What didn't go well:**
+- Another payment provider declined Dreamport late in the sprint, during #244's research. Possibly good news in disguise, since the bad news came quickly, but it adds to the doubt that Dreamport can earn revenue at all.
+- Ian didn't make last retro's change.
+
+**Flagged topics:**
+- **Saturdays are tricky for the review, the retro and everything else** (PW17's review and retro moved to Tue, Dec 15; Saturday's daily scrum ran at 9:06pm): Saturdays stay. Hard Saturdays were a trend for two weeks, not every week; this one came from plans with Ian's wife and mother-in-law. Added to [Process Specifics](Process-Specifics#events), in Ian's words: "If an event falls on a weekend, even if this project works Tue-Sat, there should be a double check for any weekend plans that might conflict with weekend scrum events."
+- **Definition of Done:** no change. #278 and #279 met it, and the review found rough edges in them (#296 to #299); those are acceptable this early, especially with abandoning the product on the table, so a production walkthrough isn't part of Done. Adding `verify:production` to the definition: no value, not added.
+- **`verify:production` fails its subdomain/preview check** (likely the Cloudflare token's scope): noted on [#284](https://github.com/ianjmacintosh/dreamport/issues/284#issuecomment-7742784895), no separate issue.
+- **SLE:** set to "90% of items are solved in 3 days or less", now on [Process Specifics](Process-Specifics#flow-metrics). From the 18 finished items in [Flow-Metrics](Flow-Metrics): 17 (94%) finished within 3 days; 13 (72%) within 2 days; 9 (50%) within 1 day. The outlier is #248 at 9 days. Ian had wanted to check "Flow Metrics for Scrum Teams" first; the team set it now.
+
+**Scrumbag feedback (raised during the retro):** asking "what else went well?" round after round reads as fishing for a specific answer. After an empty-ish answer, move on instead.
+
+**One change for PW18:** "Dreamport has at least one eval agents can use, possibly even for hill-climbing"
