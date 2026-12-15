@@ -128,7 +128,7 @@ Scheduled 1:00pm, held 9:06pm to 9:10pm BRT, inside the 15-minute timebox.
 
 ## Review, Sat Dec 12
 
-Held late: scheduled Sat, Dec 12, 5:00pm, held Tue, Dec 15, 1:01pm to 1:31pm BRT, inside the 30-minute timebox. Not recorded.
+Held late: scheduled Sat, Dec 12, 5:00pm, held Tue, Dec 15, 1:01pm to 1:30pm BRT, inside the 30-minute timebox. Not recorded.
 
 - **Goal result:** Met, live on production. Ian connected Claude Code to production, the agent read his Products and Journeys and filled the missing fields on a Worksheet, and Revoke Now cut off its access. What it gives users: they can do their work from their agent, building their product in the chat where they already are, instead of going through the UI every time.
 - **Release notes:** [v0.10.0: Agentic Workflow Support](https://github.com/ianjmacintosh/dreamport/releases/tag/v0.10.0).
