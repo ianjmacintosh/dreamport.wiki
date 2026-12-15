@@ -73,7 +73,7 @@ Board changes are listed below the table. The table on [Flow-Metrics](Flow-Metri
 2. **Sprint goal and its value.** The scrum master reads the goal. The product owner says what it gives users.
 3. **Walkthrough.** The product owner drives, on production, as a real user: a Guide account for Guide steps, the product owner's personal Gmail account for User steps. The goal's flow comes first, then any other shipped work that's interesting and practical to demo. Typo fixes and edge-case bugs usually aren't. The product owner types what they see as they go; the scrum master notes each rough edge in a sentence, without discussion.
 4. **Goal result.** Based on the walkthrough, the product owner calls it: met, partly met, or not met.
-5. **Findings.** The scrum master reads the rough edges back. The product owner sorts each one: file it (the scrum master files it with `needs-triage`), fold it into an existing issue, or drop it.
+5. **Findings.** The scrum master reads the rough edges back with a proposed action for each: open a new issue (labeled `needs-triage`), add it to an existing issue, or nothing. The product owner agrees or changes each one.
 6. **Direction.** The product owner says where the product goes next, and the scrum master lists what's open for planning. An unfinished item comes up only if it matters to the direction. This feeds planning; it doesn't set the next goal.
 7. **Close.** The scrum master announces "Sprint Review is over" with the time.
 
