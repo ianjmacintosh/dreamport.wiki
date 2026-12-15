@@ -128,6 +128,26 @@ Scheduled 1:00pm, held 9:06pm to 9:10pm BRT, inside the 15-minute timebox.
 
 ## Review, Sat Dec 12
 
+Held late: scheduled Sat, Dec 12, 5:00pm, held Tue, Dec 15, 1:01pm to 1:31pm BRT, inside the 30-minute timebox. Not recorded.
+
+- **Goal result:** Met, live on production. Ian connected Claude Code to production, the agent read his Products and Journeys and filled the missing fields on a Worksheet, and Revoke Now cut off its access. What it gives users: they can do their work from their agent, building their product in the chat where they already are, instead of going through the UI every time.
+- **Release notes:** [v0.10.0: Agentic Workflow Support](https://github.com/ianjmacintosh/dreamport/releases/tag/v0.10.0).
+- **Walkthrough findings:**
+  1. Settings is blank for a moment while it loads. Filed with 2 as [#296](https://github.com/ianjmacintosh/dreamport/issues/296).
+  2. The Connect Claude Code screen is blank for a while before it shows. Filed as [#296](https://github.com/ianjmacintosh/dreamport/issues/296).
+  3. The consent screen shows a `localhost` redirect address, which reads as broken. Filed as [#297](https://github.com/ianjmacintosh/dreamport/issues/297).
+  4. Going back to the consent screen after approving lets you click Deny, which leads to a `localhost` error page. Filed as [#298](https://github.com/ianjmacintosh/dreamport/issues/298).
+  5. Settings briefly shows no authorized agents before the agent appears. Filed as [#299](https://github.com/ianjmacintosh/dreamport/issues/299).
+  6. After Revoke Now, the agent retried for about 30 seconds before reporting lost access. Dropped: most likely Claude Code's retrying.
+  - Praise: the Settings dialog's instructions are straightforward; the agent's table of Products and Journeys and its Worksheet fill worked well; Revoke Now works.
+  - Not Dreamport: the `localhost` callback failed because Claude Code runs in the devcontainer; pasting the callback URL into Claude Code finished the sign-in. The wait while connecting is Claude Code's.
+- **Direction:** open. Ian has major doubts about the project, because a payment provider that supports a "marketplace lite" (Guides keep 100% of payments and pay Dreamport for their listing) looks practically impossible to get. Three options:
+  1. Abandon it: not viable without investing in an LLC.
+  2. Back-burner it: keep improving Paths and the overall experience, for its value to users (Ian included) and as a portfolio piece, with no work on revenue.
+  3. Grind it out: file an LLC, keep trying payment processors, possibly query Venmo or Zelle directly, and reopen license keys.
+
+  Ian leans toward 2, but worries about throwing good time after bad. Open for planning: payment provider research (#244, ADR 0021 on a local branch), the Polar sandbox check (#292), a Guide revokes a buyer's access (#293), remove Stripe (#245), Gemini (#294) and Grok (#295) agents, the rough edges #296 to #299, and pending-migration scripts (#284).
+
 ## Retro, Sat Dec 12
 
 **Flagged for this retro:**
