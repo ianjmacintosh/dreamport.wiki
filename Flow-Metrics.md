@@ -24,13 +24,17 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #248 | 2026-11-26 00:01 UTC | 2026-12-04 23:39 UTC | |
 | #259 | 2026-12-01 20:45 UTC | 2026-12-02 20:28 UTC | |
 | #260 | 2026-12-01 20:45 UTC | 2026-12-03 20:04 UTC | |
-| #244 | 2026-12-08 16:38 UTC | | |
+| #244 | 2026-12-08 16:38 UTC | | Closed as not planned at PW18 planning (2026-12-15 18:33 UTC); no finish time |
 | #255 | 2026-12-08 16:38 UTC | 2026-12-10 01:41 UTC | |
 | #273 | 2026-12-08 16:38 UTC | 2026-12-08 19:55 UTC | |
 | #274 | 2026-12-08 16:38 UTC | 2026-12-10 18:54 UTC | |
 | #275 | 2026-12-08 16:38 UTC | 2026-12-11 15:36 UTC | |
 | #278 | 2026-12-08 23:33 UTC | 2026-12-09 22:12 UTC | Added to PW17 after planning |
 | #279 | 2026-12-08 23:33 UTC | 2026-12-10 18:31 UTC | Added to PW17 after planning |
+| #300 | 2026-12-15 18:33 UTC | | |
+| #301 | 2026-12-15 18:33 UTC | | |
+| #296 | 2026-12-15 18:33 UTC | | Stretch |
+| #124 | 2026-12-15 18:33 UTC | | Stretch |
 
 Start is defined in [Process Specifics](Process-Specifics#flow-metrics). Finish is the time the item's status became Done.
 
