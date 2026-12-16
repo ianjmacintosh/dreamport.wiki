@@ -54,6 +54,14 @@ Scheduled 3:00pm (moved from 2:00pm, after PW17's review and retro), held 3:07pm
 
 ## Daily Scrum, Wed Dec 16
 
+Scheduled 1:00pm, held 2:01pm to 2:14pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** no change. Nothing has finished; the four start rows were added at planning.
+- **Sprint goal:** On Schedule, not yet met. Nothing delivered yet; four working days left, today included.
+- **Work in progress:**
+  - [#300](https://github.com/ianjmacintosh/dreamport/issues/300), landing page: Ian builds the video asset for the homepage with AI tooling today and expects to wrap it up, giving the product home a head start. The prototype's picks so far: the "Marker" layout, the Crimson & Sky palette and the dream-reel motif.
+- **Decisions:** no board changes. Tuesday's 3:45pm daily scrum has no note.
+
 ## Daily Scrum, Thu Dec 17
 
 ## Daily Scrum, Fri Dec 18
