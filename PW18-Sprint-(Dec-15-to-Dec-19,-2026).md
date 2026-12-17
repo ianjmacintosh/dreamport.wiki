@@ -64,6 +64,16 @@ Scheduled 1:00pm, held 2:01pm to 2:14pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Thu Dec 17
 
+Scheduled 1:00pm, held 3:12pm to 3:20pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** no change. Nothing has finished.
+- **Sprint goal:** At Risk. The product home hasn't started and has two working days left, not the three the SLE allows. The stretch items (#124, #296) are at more risk still.
+- **Work in progress:**
+  - [#300](https://github.com/ianjmacintosh/dreamport/issues/300), landing page: Ian finishes it today. It was almost done last night; the time went into tuning the homepage elements.
+  - [#301](https://github.com/ianjmacintosh/dreamport/issues/301), product home: Ian starts it today.
+- **Decisions:** no board changes.
+- **Open question:** Ian isn't sure the landing page and product home alone meet the goal. A user who goes into a part of the product still on the old styles might be something to apologize for. Left for the Product Owner outside the daily scrum.
+
 ## Daily Scrum, Fri Dec 18
 
 ## Daily Scrum, Sat Dec 19
