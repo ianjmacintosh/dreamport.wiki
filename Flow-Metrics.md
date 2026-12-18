@@ -31,7 +31,7 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #275 | 2026-12-08 16:38 UTC | 2026-12-11 15:36 UTC | |
 | #278 | 2026-12-08 23:33 UTC | 2026-12-09 22:12 UTC | Added to PW17 after planning |
 | #279 | 2026-12-08 23:33 UTC | 2026-12-10 18:31 UTC | Added to PW17 after planning |
-| #300 | 2026-12-15 18:33 UTC | | |
+| #300 | 2026-12-15 18:33 UTC | 2026-12-18 00:56 UTC | PR #306 merged; live on production (Ian confirmed at the Dec 18 daily scrum) |
 | #301 | 2026-12-15 18:33 UTC | | |
 | #296 | 2026-12-15 18:33 UTC | | Stretch |
 | #124 | 2026-12-15 18:33 UTC | | Stretch |
