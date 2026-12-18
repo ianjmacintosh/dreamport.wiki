@@ -89,3 +89,6 @@ Scheduled 1:00pm, held 1:26pm to 1:29pm BRT, inside the 15-minute timebox.
 ## Review, Sat Dec 19
 
 ## Retro, Sat Dec 19
+
+**Flagged topics:**
+- **Two cycle times: how to manage them.** The flow table starts an item when it's committed to the sprint (Iteration set), so it measures the queue plus the work. GitHub also records when an item moves to In progress, which measures the work itself. On Dec 17, the 19 finished items took up to 9 days by the first measure and at most 1.36 days by the second. The SLE (3 days) was set from the first. Raised at the Dec 17 and 18 daily scrums.
