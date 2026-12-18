@@ -76,6 +76,14 @@ Scheduled 1:00pm, held 3:12pm to 3:20pm BRT, inside the 15-minute timebox.
 
 ## Daily Scrum, Fri Dec 18
 
+Scheduled 1:00pm, held 1:26pm to 1:29pm BRT, inside the 15-minute timebox.
+
+- **Flow table:** added #300's finish time, 2026-12-18 00:56 UTC, when PR #306 merged. Ian confirmed it's live on production.
+- **Sprint goal:** On Schedule. The landing page is done and the product home is in progress with about 28 hours left. Ian expects the app to look half-old, half-new, since only some parts get the new look.
+- **Work in progress:**
+  - [#301](https://github.com/ianjmacintosh/dreamport/issues/301), product home: Ian is working on it now.
+- **Decisions:** no board changes.
+
 ## Daily Scrum, Sat Dec 19
 
 ## Review, Sat Dec 19
