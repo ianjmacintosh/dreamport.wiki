@@ -82,7 +82,7 @@ Scheduled 1:00pm, held 1:26pm to 1:29pm BRT, inside the 15-minute timebox.
 - **Sprint goal:** On Schedule. The landing page is done and the product home is in progress with about 28 hours left. Ian expects the app to look half-old, half-new, since only some parts get the new look.
 - **Work in progress:**
   - [#301](https://github.com/ianjmacintosh/dreamport/issues/301), product home: Ian is working on it now.
-- **Decisions:** no board changes.
+- **Decisions:** no board changes during the scrum. Right after it, Ian added [#307](https://github.com/ianjmacintosh/dreamport/issues/307) to the sprint: a walkthrough of the app once the product home is in, to decide whether quick tidying would make it look less half-baked.
 
 ## Daily Scrum, Sat Dec 19
 
