@@ -35,7 +35,7 @@ We track each item's issue number, start time, and finish time. WIP is inferred 
 | #301 | 2026-12-15 18:33 UTC | | |
 | #296 | 2026-12-15 18:33 UTC | | Stretch |
 | #124 | 2026-12-15 18:33 UTC | | Stretch |
-| #307 | 2026-12-18 16:31 UTC | | Added to PW18 at the Dec 18 daily scrum |
+| #307 | 2026-12-18 16:31 UTC | | Added to PW18 right after the Dec 18 daily scrum |
 
 Start is defined in [Process Specifics](Process-Specifics#flow-metrics). Finish is the time the item's status became Done.
 
