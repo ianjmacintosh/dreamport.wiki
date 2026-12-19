@@ -91,7 +91,7 @@ Scheduled 1:00pm, held 2:44pm to 2:59pm BRT. The timebox ran out before the chan
 - **Flow table:** no change. Nothing has finished.
 - **Sprint goal:** no status given at the close. Ian believes the remaining work can be met before the 5:00pm review.
 - **Work in progress:**
-  - [#301](https://github.com/ianjmacintosh/dreamport/issues/301), product home: the app's White colours merged yesterday (PR #308). Ian is making tweaks before opening the pull request for the signed-in home, and will merge it once the tests pass.
+  - [#301](https://github.com/ianjmacintosh/dreamport/issues/301), product home: the app's White colors merged yesterday (PR #308). Ian is making tweaks before opening the pull request for the signed-in home, and will merge it once the tests pass.
   - [#307](https://github.com/ianjmacintosh/dreamport/issues/307), walkthrough: Ian is tidying now, and will do a walkthrough later today that may turn up more to tidy.
 - **Open:** the changes check, whether to move #307 to In progress. Not covered before the timebox ran out.
 - **Refinement list:** the sign-in code email looks very rough.
