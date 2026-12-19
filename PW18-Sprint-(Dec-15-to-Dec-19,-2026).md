@@ -98,6 +98,25 @@ Scheduled 1:00pm, held 2:44pm to 2:59pm BRT. The timebox ran out before the chan
 
 ## Review, Sat Dec 19
 
+Scheduled 5:00pm, held late, 5:26pm to 6:02pm BRT, over the 30-minute timebox. Not recorded. A user walked through the app with Ian and gave feedback.
+
+- **Goal result:** met, live on production. The user said it gives her confidence that it's a real site: professionalism. The details she named came from paying extra-close attention. Ian still sees more polish to do, because he wants it to be perfect.
+- **Release notes:** no release yet; the latest is [v0.10.0](https://github.com/ianjmacintosh/dreamport/releases/tag/v0.10.0). This Sprint merged the landing page (PR #306), the app in White (PR #308) and the signed-in home (PR #309).
+- **Walkthrough findings:**
+  - Praise: it looks good and feels professional, the black-and-white color scheme works, and it doesn't throw tons of information at the user.
+  1. The app takes a very long time to load: new issue [#311](https://github.com/ianjmacintosh/dreamport/issues/311).
+  2. An account Ian thought had Products showed zero after sign-in: new issue [#312](https://github.com/ianjmacintosh/dreamport/issues/312).
+  3. Adding an idea is slow: in [#311](https://github.com/ianjmacintosh/dreamport/issues/311).
+  4. The Pathfinder screen is a wall of text: comment on [#269](https://github.com/ianjmacintosh/dreamport/issues/269#issuecomment-7874529874).
+  5. The dropdown arrow sits too close to the edge: comment on [#307](https://github.com/ianjmacintosh/dreamport/issues/307#issuecomment-7874530949).
+  6. "Current Journey" in the breadcrumbs feels clumsy: new issue [#313](https://github.com/ianjmacintosh/dreamport/issues/313).
+  7. The worksheet's lines make it look like you can write only 3 lines: comment on [#200](https://github.com/ianjmacintosh/dreamport/issues/200#issuecomment-7874530415).
+  8. The app needs a better "back" button: new issue [#314](https://github.com/ianjmacintosh/dreamport/issues/314).
+  9. It isn't clear whether "Abandon Journey" destroys information or can be undone: new issue [#315](https://github.com/ianjmacintosh/dreamport/issues/315).
+  10. The "Dream Sequence" heading needs more space above its subheadings: comment on [#307](https://github.com/ianjmacintosh/dreamport/issues/307#issuecomment-7874530949).
+- **Direction:** time to say goodbye to Dreamport and hello to something else. Payments aren't happening. The polished sign-in code email (#134) is a definite yes. Maybe some polish, if an agent can work through a batch of it with Ian reviewing at the end. Open for planning: the walkthrough tidying (#307), today's new issues, the stretch items (#124, #296) and #134.
+- **Parked for the retro:** Ian would have liked to walk through the app alone before the review; coming up with feedback on the spot disrupted it.
+
 ## Retro, Sat Dec 19
 
 **Flagged topics:**
