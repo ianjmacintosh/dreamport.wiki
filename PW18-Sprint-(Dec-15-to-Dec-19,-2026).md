@@ -119,5 +119,27 @@ Scheduled 5:00pm, held late, 5:26pm to 6:02pm BRT, over the 30-minute timebox. N
 
 ## Retro, Sat Dec 19
 
+Scheduled 5:30pm, held late, 7:15pm to 7:50pm BRT, inside the 60-minute timebox.
+
+**Last retro's change:** "Dreamport has at least one eval agents can use, possibly even for hill-climbing"
+- **Did it work?** No. There's no eval on main, and no issue or branch for one. Ian still doesn't know much about evals.
+
+**Went well:**
+- The Increment looks far better than before, not even close. Some polish, the "little big details", would still add a lot, and real user testing is what would uncover it.
+- Ian is experimenting with Antigravity, Google's AI tool. It's worse than Claude Code for this work, but he's glad to be trying something different.
+- Including Ian's wife in the Sprint Review brought human feedback.
+- Side note, outside Dreamport: a more realistic run-through of how Scrumbag works.
+
+**Didn't go well:**
+- Ian didn't walk through the app alone before the review. He felt underprepared, and to him some rough edges really showed.
+- The review's walkthrough felt awkward: working out how to fit an agent Scrum Master into the conversation, reading off the screen while trying to connect with an audience who isn't really a user.
+- Shipping was a last-minute scramble; the app overhaul got over the finish line just in time for the review.
+- There are still no release notes for this Sprint.
+- An overall feeling of "what's the point?" about the project, since Ian knows he needs to abandon it.
+- The e2e tests are very slow. Ian's agent is working on it.
+
 **Flagged topics:**
-- **Two cycle times: how to manage them.** The flow table starts an item when it's committed to the sprint (Iteration set), so it measures the queue plus the work. GitHub also records when an item moves to In progress, which measures the work itself. On Dec 17, the 19 finished items took up to 9 days by the first measure and at most 1.36 days by the second. The SLE (3 days) was set from the first. Raised at the Dec 17 and 18 daily scrums.
+- **Two cycle times: how to manage them.** The flow table starts an item when it's committed to the sprint (Iteration set); GitHub also records when an item moves to In progress. On Dec 17, the 19 finished items took up to 9 days by the first measure and at most 1.36 days by the second. The SLE (3 days) was set from the first. **Outcome:** keep measuring from commitment. The In progress to Done time stays available in GitHub's history when it's useful, for example to understand how long the work itself takes.
+- **Saturday's daily scrum ran out of time before the changes check** (whether to move [#307](https://github.com/ianjmacintosh/dreamport/issues/307), the walkthrough, to In progress). **Outcome:** #307 stays open in the backlog. It's still useful for uncovering rough edges, and doing it before the review would have avoided some of today's stumbles.
+
+**One change for PW19:** "Before Sprint Review, walk through everything I'll show solo (on production, at least an hour before Sprint Review) and record rough edges"
